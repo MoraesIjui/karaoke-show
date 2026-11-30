@@ -1,0 +1,34 @@
+name: Sincronizar catálogo com Supabase
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-catalog-db.yml'
+permissions:
+  contents: read
+concurrency:
+  group: karaoke-catalog-db-manual
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Publicar catálogo existente no Supabase
+        env:
+          SUPABASE_URL: https://zpoxuqjmjgxlxvwdzwps.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo '::error::Secret KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY ausente.'
+            exit 1
+          fi
+          node tools/sync-catalog-db.mjs
