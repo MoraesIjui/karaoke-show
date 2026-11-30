@@ -1,9 +1,4 @@
-.DS_Store
 node_modules/
-dist/
-coverage/
+.dev.vars
 .env
-*.keystore
-*.jks
-android/.gradle/
-android/local.properties
+.wrangler/

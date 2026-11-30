@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172822">
+  <title>Raiz ERP · Gestão de Indumentárias</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark"><span>R</span></div><div><div class="brand-name">RAIZ <strong>ERP</strong></div><div class="brand-sub">INDUMENTÁRIAS GAÚCHAS</div></div></div>
+      <div class="sidebar-label">ÁREA DE TRABALHO</div>
+      <nav id="main-nav">
+        <button class="nav-item active" data-page="painel"><span class="nav-icon">◫</span> Visão geral</button>
+        <button class="nav-item" data-page="clientes"><span class="nav-icon">♧</span> Clientes</button>
+        <button class="nav-item" data-page="grupos"><span class="nav-icon">♙</span> CTGs e participantes</button>
+        <button class="nav-item" data-page="pedidos"><span class="nav-icon">▤</span> Encomendas</button>
+        <button class="nav-item" data-page="medidas"><span class="nav-icon">⌁</span> Medidas visuais</button>
+        <button class="nav-item" data-page="producao"><span class="nav-icon">✂</span> Produção</button>
+        <button class="nav-item" data-page="costureiras"><span class="nav-icon">♢</span> Costureiras</button>
+        <button class="nav-item" data-page="estoque"><span class="nav-icon">▥</span> Estoque</button>
+        <button class="nav-item" data-page="financeiro"><span class="nav-icon">↗</span> Financeiro</button>
+        <button class="nav-item" data-page="custos"><span class="nav-icon">▦</span> Custos por peça</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="demo-dot"></div><div><strong>Ambiente de demonstração</strong><small>Dados fictícios · acesso restrito</small></div></div>
+    </aside>
+    <div class="content-shell">
+      <header class="topbar">
+        <div class="crumb"><button class="mobile-toggle" id="menu-btn" title="Menu">☰</button><span class="muted">Gestão empresarial</span><span class="slash">/</span><span id="section-title">Visão geral</span></div>
+        <div class="top-actions"><div class="chip">● Prévia Cloudflare v0.4</div><div class="avatar">RG</div></div>
+      </header>
+      <main id="app-content" class="main-content"><div class="loading">Carregando dados de demonstração…</div></main>
+      <footer class="footer">RAIZ ERP · Prévia protegida e somente leitura · Dados fictícios · Sem persistência</footer>
+    </div>
+  </div>
+  <div id="dialog-layer" class="dialog-layer hidden" role="presentation"><div class="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title"><div class="dialog-header"><h2 id="dialog-title">Novo registro</h2><button class="close" id="dialog-close" aria-label="Fechar">×</button></div><form id="dialog-form" class="dialog-form"></form></div></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>
