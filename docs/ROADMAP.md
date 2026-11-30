@@ -5,11 +5,11 @@
 ## Banco de músicas, tendências e lançamentos — 30/11/2026
 
 - [x] Banco de músicas Supabase com quatro tabelas protegidas por RLS
-- [x] Carga inicial de 239 músicas e 200 posições monitoradas
+- [x] Migração de 339 referências e 300 posições monitoradas para a conta secundária
 - [x] Leitura do catálogo central pelo aplicativo com chave publicável
 - [x] Tela de hits atuais, lançamentos e ranking anual parcial
 - [x] Sincronizador de metadados PostgreSQL preparado no GitHub Actions
-- [ ] Configurar Secret KARAOKE_SUPABASE_SERVICE_ROLE_KEY no GitHub para ativar escrita recorrente
+- [ ] Configurar Secret KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY para atualização do banco secundário
 - [ ] Sincronizar favoritos pessoais com o login do Supabase
 - [ ] Testar áudio, armazenamento e reprodução na TV Box
 
