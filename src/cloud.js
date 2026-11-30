@@ -1,7 +1,7 @@
 import { CLOUD } from './cloud-config.js';
 import { parseLrc, parseNoteMap, addNotesToLines, fileAudioDuration } from './importer.js';
 import { isMidiName, parseMidiFile, midiLyricsToLrc } from './midi.js';
-const KEY='karaoke-show-session-v1';
+const KEY='karaoke-show-session-v2:'+new URL(CLOUD.url).hostname;
 const REST=CLOUD.url+'/rest/v1', STORAGE=CLOUD.url+'/storage/v1/object';
 function session(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch{return null;}}
 function save(s){if(s)localStorage.setItem(KEY,JSON.stringify(s));else localStorage.removeItem(KEY);}
