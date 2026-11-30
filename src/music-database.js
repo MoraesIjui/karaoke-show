@@ -1,7 +1,7 @@
 import {CLOUD} from './cloud-config.js';
 
 const API=CLOUD.url+'/rest/v1';
-const cacheKey='karaoke-show-db-public-catalog-v1';
+const cacheKey='karaoke-show-db-public-catalog-v2:'+new URL(CLOUD.url).hostname;
 const readRows=rows=>Array.isArray(rows)?rows.filter(x=>x&&typeof x.source_key==='string'&&
   typeof x.title==='string'&&typeof x.artist==='string').slice(0,1500):[];
 const num=(value)=>Number.isInteger(Number(value))?Number(value):0;
