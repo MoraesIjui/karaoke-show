@@ -23,6 +23,14 @@ No menu **Repertório automático**, escolha país, idioma, ritmos, quantidade d
 
 **Importante:** fontes Jamendo são apenas referências musicais sem notas/legendas UltraStar, e exigem configurar JAMENDO_CLIENT_ID no GitHub Actions. O índice remoto não é uma promessa de centenas de karaokês brasileiros, não inclui gravações e não substitui o acervo local. Consulte [docs/REPERTORIO-AUTOMATICO.md](docs/REPERTORIO-AUTOMATICO.md).
 
+## Banco de músicas e hits do ano
+
+O Supabase agora possui tabelas de catálogo musical, posições nos rankings, favoritos privados e histórico de sincronização. A carga inicial contém **239 referências** (39 UltraStar e 200 tendências) e 200 posições observadas; não são arquivos de áudio.
+
+A tela **Hits e lançamentos** permite acompanhar músicas em alta, lançamentos recentes e um ranking anual parcial, com a data de início do monitoramento. O Supabase fornece o catálogo central de metadados enquanto o GitHub continua disponibilizando índices offline.
+
+Para ativar a gravação automática no banco após cada atualização do GitHub Actions, configure o Secret **KARAOKE_SUPABASE_SERVICE_ROLE_KEY**. Veja [docs/BANCO-DE-MUSICAS.md](docs/BANCO-DE-MUSICAS.md) para instruções seguras.
+
 ## UltraStar: letras, áudio e notas de referência
 
 A importação **UltraStar** recebe um ZIP com `song.txt` e áudio MP3/OGG em cada pasta, converte **BPM/GAP, sílabas e notas** para o formato usado pelo Karaoke Show e permite pontuar quando conectado a microfone compatível. As faixas ficam no próprio dispositivo; `license.txt` é preservado e pode ser consultado na página da música.
