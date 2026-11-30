@@ -8,6 +8,7 @@ on:
     paths:
       - 'tools/sync-repertoire.mjs'
       - 'tests/repertoire-sync.test.mjs'
+      - 'tools/sync-catalog-db.mjs'
       - '.github/workflows/sync-repertoire.yml'
 permissions:
   contents: write
@@ -42,4 +43,14 @@ jobs:
           else
             git commit -m "data(repertoire): sincronizar índice diário de músicas licenciadas [skip ci]"
             git push origin HEAD:main
+          fi
+      - name: Publicar metadados no banco Supabase (opcional)
+        env:
+          SUPABASE_URL: https://cxufykhucwzexcogxull.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "Integração Supabase aguardando KARAOKE_SUPABASE_SERVICE_ROLE_KEY no GitHub Secrets."
+          else
+            node tools/sync-catalog-db.mjs
           fi
