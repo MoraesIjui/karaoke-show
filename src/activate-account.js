@@ -1,4 +1,4 @@
-/* Ativação isolada do novo Supabase. A aplicação principal ainda aponta à origem. */
+/* Ativação e recuperação do Supabase dedicado do Karaoke Show. */
 const AUTH_URL = "https://zpoxuqjmjgxlxvwdzwps.supabase.co";
 const PUBLIC_KEY = "sb_publishable_AW2oAoSGKbQqaTp2q4cNEg_vJ__OEWi";
 const REDIRECT = "https://moraesijui.github.io/karaoke-show/ativar-conta.html";
