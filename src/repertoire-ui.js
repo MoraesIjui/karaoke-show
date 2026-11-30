@@ -2,7 +2,7 @@ import { RHYTHMS,filterRepertoire,repertoireIsInstalled,
   repertoireStatus,safeRepertoireUrl } from './repertoire.js';
 
 /** Renderização textual da central, sem construir HTML de metadados sem escape. */
-export function renderRepertoirePage({index,prefs,search='',installed=[],busy=false,progress='',header,esc}){
+export function renderRepertoirePage({index,prefs,search='',installed=[],busy=false,progress='',header,esc,databaseStats=null,databaseCached=false}){
   const selection=filterRepertoire(index,prefs,{search,installed});
   const info=repertoireStatus(index);
   const source=info.sources||{};
@@ -56,6 +56,7 @@ export function renderRepertoirePage({index,prefs,search='',installed=[],busy=fa
     '<p class="muted">'+esc(stateText)+'</p></div><div class="rep-counts">'+
     '<strong>'+ready+' karaokês elegíveis</strong><span>'+refs+' referências sem karaokê pronto</span></div></div>'+
     '<p class="small-muted">UltraStar: '+esc(String(index?.sourceCounts?.ultrastar||0))+' referências no índice · Jamendo: '+esc(String(index?.sourceCounts?.jamendo||0))+' referências</p>'+
+    (databaseStats&&databaseStats.total?'<p class="rep-db-count">Banco central Supabase: <strong>'+databaseStats.total+' registros</strong> · '+databaseStats.licensed+' karaokês licenciados · '+databaseStats.hits+' referências de rankings'+(databaseCached?' (cópia local)':'')+'</p>':'')+
     (source.jamendo==='not_configured'?'<p class="rep-message">Jamendo ainda não configurado. É necessário adicionar <code>JAMENDO_CLIENT_ID</code> aos Secrets do GitHub Actions; sem isso, mostramos somente o catálogo UltraStar.</p>':'')+
     '<div class="rep-actions"><label class="rep-search">Pesquisar nesta seleção <input id="repertoire-search" type="search" class="text-input" value="'+esc(search)+'" placeholder="Título, artista ou estilo…"/></label>'+
     '<button type="button" class="btn btn-primary" data-action="repertoire-install-batch" '+(busy?'disabled':'')+'>Instalar até 5 karaokês elegíveis</button></div>'+
