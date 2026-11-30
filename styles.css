@@ -153,3 +153,36 @@
 .rep-muted{font-size:11px;color:var(--muted)}
 @media(max-width:1080px){.rep-selects{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:690px){.rep-panel{padding:15px}.rep-song-list{grid-template-columns:1fr}.rep-selects{grid-template-columns:1fr}.rep-counts{text-align:left}.rep-actions>.btn{width:100%}}
+
+
+/* Radar de tendências: rankings, lançamentos e versões de karaokê. */
+.trend-panel{margin:20px 0;padding:24px}
+.trend-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.trend-top h2{font-size:22px;margin:0 0 6px}
+.trend-top p{color:var(--muted);font-size:13px}
+.trend-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:20px 0}
+.trend-overview>span{padding:13px;border-radius:11px;background:var(--surface-2);font-size:12px;display:flex;flex-direction:column;gap:6px;color:var(--muted);border:1px solid var(--border)}
+.trend-overview strong{font-size:24px;color:var(--ink)}
+.trend-filters{display:grid;grid-template-columns:1fr 1fr 2fr;gap:12px;margin:18px 0}
+.trend-filters label{display:flex;flex-direction:column;gap:6px;font-size:12px;font-weight:650}
+.trend-filters select,.trend-filters input{min-height:45px;border:1px solid var(--border);border-radius:10px;padding:10px;background:var(--surface-2);color:var(--ink)}
+.trend-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:20px 0}
+.trend-tab{border:1px solid var(--border);padding:10px 12px;border-radius:12px;font-size:12px;color:var(--ink);background:var(--surface-2);cursor:pointer}
+.trend-tab.active{background:#473169;border-color:#9162ed;color:#fff}
+.trend-warning{padding:12px 14px;border-left:3px solid #debd74;background:var(--surface-2);font-size:13px;line-height:1.55;border-radius:8px}
+.trend-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.trend-track{padding:17px;background:var(--surface-2);border:1px solid var(--border);border-radius:13px;display:flex;flex-direction:column;gap:9px;min-width:0}
+.trend-track h3{font-size:17px;margin:0}
+.trend-track p{font-size:13px;color:var(--muted);margin:0}
+.trend-track-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;font-weight:650;color:#d6baf9}
+.trend-new{border:1px solid #94775d;border-radius:6px;padding:3px 8px;font-size:11px;color:#ffd6ab}
+.trend-meta{display:flex;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted)}
+.trend-meta span{background:#2b2240;border-radius:6px;padding:4px 8px}
+.trend-availability{font-size:12px;line-height:1.55}
+.trend-actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-top:auto}
+.trend-actions a{color:#d4b5ff;text-decoration:underline;font-size:12px}
+.trend-actions button{font-size:12px}
+.rep-db-count{background:var(--surface-2);padding:10px 12px;border-radius:10px;font-size:12px;margin:12px 0;color:var(--muted)}
+.rep-db-count strong{color:var(--ink)}
+@media(max-width:880px){.trend-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.trend-grid{grid-template-columns:1fr}}
+@media(max-width:550px){.trend-panel{padding:15px}.trend-filters{grid-template-columns:1fr}.trend-overview{grid-template-columns:1fr}}
