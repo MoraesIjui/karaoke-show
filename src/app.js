@@ -9,6 +9,9 @@ import { importKaraokeZip } from './zip-batch.js';
 import { importUltraStarZip, installOpenTestSong, installRepertoireUltraStar, OPEN_TEST_SONGS } from './ultrastar-import.js';
 import { readRepertoirePreferences,saveRepertoirePreferences,fetchRepertoireIndex,filterRepertoire,downloadableRepertoire } from './repertoire.js';
 import { renderRepertoirePage } from './repertoire-ui.js';
+import { fetchPublicMusicCatalog,catalogDatabaseStats } from './music-database.js';
+import { fetchMusicTrends,readTrendSettings,writeTrendSettings,readWatchedTrends,writeWatchedTrends,findLicensedKaraoke } from './music-trends.js';
+import { renderMusicTrends } from './music-trends-ui.js';
 import { midi4youSuggestions, midi4youGenres, midi4youSongUrl, filterMidi4YouSongs } from './midi4you-catalog.js';
 import { parseLrc, parseNoteMap, addNotesToLines, fileAudioDuration } from './importer.js';
 import { DEFAULT_SETTINGS, readLocal, persistLocal, listImports, saveImport, removeImport, cleanSinger } from './storage.js';
@@ -26,7 +29,10 @@ const state = {
   lastLyricKey: '', overlay: '', toastTimer: null, installing: null,
   importBusy: false, cloudSongs: [], cloudError: '', cloudBusy: false, cloudAdmin: false, cloudRecoveryMode: '', midi4youSearch: '', midi4youGenre: 'Todas', zipBusy: false, zipReport: null, zipProgress: '', ultraBusy: false, ultraReport: null, ultraProgress: '', demoBusy: false,
   repertoireIndex: null, repertoirePrefs: readRepertoirePreferences(), repertoireSearch: '',
-  repertoireBusy: false, repertoireInstalling: false, repertoireProgress: ''
+  repertoireBusy: false, repertoireInstalling: false, repertoireProgress: '',
+  musicDatabase: [], musicDbCached: false,
+  trendIndex: null, trendSettings: readTrendSettings(), trendWatched: readWatchedTrends(),
+  trendsBusy: false, trendsProgress: ''
 };
 
 const ICONS = {
@@ -83,7 +89,7 @@ function navItem(id, label, icon) { return `<button type="button" class="nav-lin
 function sidebar() {
   return `<aside class="sidebar"><div class="brand"><span class="brand-icon">${svg('mic', 26)}</span><span class="brand-name">KARAOKE<br/><strong>SHOW</strong></span></div>
     <div class="sidebar-label">MENU PRINCIPAL</div><nav aria-label="Menu principal" class="nav-list">
-    ${navItem('home', 'Início', 'home')}${navItem('songs', 'Explorar músicas', 'music')}${navItem('queue', 'Fila de apresentações', 'queue')}${navItem('ranking', 'Ranking', 'trophy')}${navItem('cloud', 'Biblioteca da família', 'upload')}${navItem('repertoire', 'Repertório automático', 'music')}${navItem('midi4you', 'Descobrir MIDI', 'music')}${navItem('family-remote', 'Controle pelo celular', 'monitor')}${navItem('settings', 'Configurações', 'settings')}</nav>
+    ${navItem('home', 'Início', 'home')}${navItem('songs', 'Explorar músicas', 'music')}${navItem('queue', 'Fila de apresentações', 'queue')}${navItem('ranking', 'Ranking', 'trophy')}${navItem('cloud', 'Biblioteca da família', 'upload')}${navItem('repertoire', 'Repertório automático', 'music')}${navItem('trends', 'Hits e lançamentos', 'music')}${navItem('midi4you', 'Descobrir MIDI', 'music')}${navItem('family-remote', 'Controle pelo celular', 'monitor')}${navItem('settings', 'Configurações', 'settings')}</nav>
     <div class="sidebar-spacer"></div><div class="sidebar-promo"><span class="promo-spark">✦</span><strong>Sua sala, seu palco.</strong><p>Cante, pontue e desafie seus amigos. Sem assinatura.</p><button data-action="navigate" data-page="import" class="subtle-link">${svg('plus',16)} Importar música</button></div>
     <div class="side-footer">v0.1 • First Stage<br/>Funciona offline após instalar</div></aside>`;
 }
@@ -389,7 +395,12 @@ function render() {
       settings: renderSettings, setup: renderSetup, import: renderImport, cloud: renderCloud, midi4you: renderMidi4You,
       repertoire: () => renderRepertoirePage({ index:state.repertoireIndex,prefs:state.repertoirePrefs,
         search:state.repertoireSearch,installed:state.imported,
-        busy:state.repertoireBusy||state.repertoireInstalling,progress:state.repertoireProgress,header,esc }), 'family-remote': renderFamilyRemote
+        busy:state.repertoireBusy||state.repertoireInstalling,progress:state.repertoireProgress,header,esc,
+        databaseStats:catalogDatabaseStats(state.musicDatabase),databaseCached:state.musicDbCached }),
+      trends: () => renderMusicTrends({index:state.trendIndex,settings:state.trendSettings,
+        watched:state.trendWatched,repertoire:state.repertoireIndex,installed:state.imported,
+        busy:state.trendsBusy,progress:state.trendsProgress,header,esc }),
+      'family-remote': renderFamilyRemote
     }[state.page] || renderHome;
     app.innerHTML = `<div class="app-layout">${sidebar()}<div class="main-wrapper">${topbar()}<main class="page-content" id="main">${body()}</main></div></div>`;
   }
@@ -720,6 +731,26 @@ function repertoireProgress(message) {
   const el=document.getElementById('repertoire-status');
   if(el)el.textContent=message;
 }
+async function loadCentralMusicDB(){
+  const {rows,fromCache}=await fetchPublicMusicCatalog();
+  state.musicDatabase=rows;state.musicDbCached=fromCache;
+  if(state.page==='repertoire')render();
+}
+async function loadMusicTrends(announce=false){
+  if(state.trendsBusy)return;
+  state.trendsBusy=true;
+  state.trendsProgress='Consultando rankings, lançamentos e histórico…';
+  if(state.page==='trends')render();
+  try{
+    state.trendIndex=await fetchMusicTrends();
+    state.trendsProgress=state.trendIndex.items.length+
+      ' referências atualizadas. Áudios comerciais não são baixados.';
+    if(announce)notify(state.trendsProgress);
+  }catch(error){
+    state.trendsProgress='Falha ao consultar tendências: '+error.message;
+    if(announce)notify(state.trendsProgress,'error');
+  }finally{state.trendsBusy=false;if(state.page==='trends')render();}
+}
 async function loadRepertoireIndex(announce=false) {
   if(state.repertoireBusy)return;
   state.repertoireBusy=true;
@@ -801,7 +832,23 @@ async function handleAction(action, el) {
     case 'cloud-refresh': await refreshCloud(true); break;
     case 'install-ultrastar-demo': await handleDemoInstall([el.dataset.demo]); break;
     case 'install-ultrastar-demos': await handleDemoInstall(OPEN_TEST_SONGS.map(x=>x.id)); break;
-    case 'repertoire-refresh': await loadRepertoireIndex(true); break;
+    case 'repertoire-refresh': await loadRepertoireIndex(true); await loadCentralMusicDB(); break;
+    case 'trends-refresh': await loadMusicTrends(true); break;
+    case 'trends-view': state.trendSettings=writeTrendSettings({...state.trendSettings,view:el.dataset.view}); render(); break;
+    case 'trends-watch': {
+      const id=el.dataset.track;
+      state.trendWatched=writeWatchedTrends(state.trendWatched.includes(id)
+        ?state.trendWatched.filter(x=>x!==id):[...state.trendWatched,id]);render();
+      break;
+    }
+    case 'trends-install': {
+      const id=el.dataset.track;
+      const trend=state.trendIndex?.items?.find(x=>x.id===id);
+      const matched=findLicensedKaraoke(trend,state.repertoireIndex);
+      if(matched)await handleRepertoireInstall([matched.id]);
+      else notify('Ainda não encontramos um arquivo de karaokê autorizado para esta música.');
+      break;
+    }
     case 'repertoire-install': await handleRepertoireInstall([el.dataset.song]); break;
     case 'repertoire-install-batch': await handleRepertoireInstall(null); break;
     case 'midi4you-filter': state.midi4youGenre=el.dataset.genre || 'Todas'; render(); break;
@@ -848,6 +895,11 @@ app.addEventListener('click', event => {
 });
 app.addEventListener('change',event=>{
   const el=event.target;
+  if(el.dataset?.trendsSetting){
+    const key=el.dataset.trendsSetting;
+    state.trendSettings=writeTrendSettings({...state.trendSettings,[key]:el.value});
+    render();return;
+  }
   const prefs=state.repertoirePrefs;
   const genre=el.dataset?.repertoireGenre;
   const key=el.dataset?.repertoirePref;
@@ -875,6 +927,12 @@ app.addEventListener('submit', event => {
 });
 app.addEventListener('input', event => {
   const target = event.target;
+  if(target.id==='trends-search'){
+    state.trendSettings=writeTrendSettings({...state.trendSettings,search:target.value});
+    const pos=target.selectionStart;render();
+    const input=document.getElementById('trends-search');
+    input?.focus();input?.setSelectionRange(pos,pos);return;
+  }
   if (target.id === 'repertoire-search') {
     state.repertoireSearch=target.value;
     const pos=target.selectionStart;render();
@@ -977,7 +1035,9 @@ async function boot() {
   render();
   if (cloudUser()) { try { state.cloudAdmin = await verifyAdmin(); } catch {} }
   await refreshCloud();
-  if(location.protocol!=='file:')await loadRepertoireIndex(false);
+  if(location.protocol!=='file:'){
+    await Promise.all([loadRepertoireIndex(false),loadMusicTrends(false),loadCentralMusicDB()]);
+  }
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
