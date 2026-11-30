@@ -33,17 +33,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
         run: node tools/sync-repertoire.mjs
-      - name: Salvar somente índice público
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/repertoire.json
-          if git diff --cached --quiet; then
-            echo "Catálogo sem alterações."
-          else
-            git commit -m "data(repertoire): sincronizar índice diário de músicas licenciadas [skip ci]"
-            git push origin HEAD:main
-          fi
       - name: Publicar metadados no banco Supabase (opcional)
         env:
           SUPABASE_URL: https://cxufykhucwzexcogxull.supabase.co
@@ -53,4 +42,16 @@ jobs:
             echo "Integração Supabase aguardando KARAOKE_SUPABASE_SERVICE_ROLE_KEY no GitHub Secrets."
           else
             node tools/sync-catalog-db.mjs
+          fi
+      - name: Salvar somente índice público
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/repertoire.json
+          if git diff --cached --quiet; then
+            echo "Catálogo sem alterações."
+          else
+            git commit -m "data(repertoire): sincronizar índice diário de músicas licenciadas [skip ci]"
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
