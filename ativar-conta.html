@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="robots" content="noindex,nofollow"/>
+<meta name="referrer" content="no-referrer"/>
+<title>Ativar conta — Karaoke Show</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{min-height:100vh;display:grid;place-items:center;background:#0e1020;color:#f5f3ff;padding:18px;margin:0}
+main{width:min(100%,470px);padding:30px;border:1px solid #43415d;border-radius:20px;background:#1c1b32;box-shadow:0 22px 60px #0006}
+h1{font-size:23px;margin:0 0 12px}p{font-size:14px;line-height:1.55;color:#c8c5d9}
+form{margin-top:20px;padding-top:12px;border-top:1px solid #42415a}
+label{display:block;font-weight:600;margin:12px 0;font-size:13px}
+input{display:block;width:100%;font:inherit;padding:12px;margin:7px 0 0;border-radius:9px;border:1px solid #686781;background:#111224;color:white}
+input:focus{outline:2px solid #a58dff}
+button{width:100%;padding:12px;background:#8461ee;border:0;border-radius:10px;color:white;font-weight:700;font-size:14px;cursor:pointer}
+button:disabled{opacity:.5}
+#message{padding:12px;background:#353250;border-radius:9px}
+#message.error{background:#603142;color:#ffe5ed}
+a{color:#c7b7ff}
+[hidden]{display:none!important}
+</style></head>
+<body><main>
+<h1>🎤 Ativar conta do Karaoke Show</h1>
+<p>Esta página configura a conta do <strong>novo Supabase da família</strong>. O site principal do Karaoke Show continua conectado à infraestrutura anterior durante a migração.</p>
+<p id="message" role="status" aria-live="polite">Verificando acesso…</p>
+<form id="new-password" hidden>
+<label>Nova senha <input name="password" type="password" minlength="10" maxlength="72" autocomplete="new-password" required/></label>
+<label>Confirme a senha <input name="confirm" type="password" minlength="10" maxlength="72" autocomplete="new-password" required/></label>
+<button type="submit">Definir senha no novo Supabase</button>
+</form>
+<form id="recover" hidden>
+<p>Seu convite foi usado ou expirou? Solicite um link novo ao e-mail cadastrado.</p>
+<label>E-mail cadastrado <input name="email" type="email" autocomplete="email" required/></label>
+<button type="submit">Enviar recuperação de senha</button>
+</form>
+<form id="test-login" hidden>
+<p>Depois de salvar a senha, teste o login e o papel de administrador no novo banco.</p>
+<label>E-mail <input name="email" type="email" autocomplete="username" required/></label>
+<label>Senha <input name="password" type="password" autocomplete="current-password" required/></label>
+<button type="submit">Testar acesso ao novo Supabase</button>
+</form>
+<p><a href="./">Voltar ao Karaoke Show</a></p>
+</main><script type="module" src="./src/activate-account.js"></script></body></html>
