@@ -1,6 +1,7 @@
 /* Ativação e recuperação do Supabase dedicado do Karaoke Show. */
-const AUTH_URL = "https://zpoxuqjmjgxlxvwdzwps.supabase.co";
-const PUBLIC_KEY = "sb_publishable_AW2oAoSGKbQqaTp2q4cNEg_vJ__OEWi";
+import {CLOUD} from './cloud-config.js';
+const AUTH_URL = CLOUD.url;
+const PUBLIC_KEY = CLOUD.key;
 const REDIRECT = "https://moraesijui.github.io/karaoke-show/ativar-conta.html";
 let pendingToken = "";
 const $ = id => document.getElementById(id);
