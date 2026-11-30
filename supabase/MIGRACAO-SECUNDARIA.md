@@ -1,8 +1,26 @@
 # Migração segura do Karaoke Show para a conta Supabase Moraes Tech
 
+## Status confirmado — 30/11/2026
+
+**Estrutura e dados migrados para o destino; site/APK ainda não alterados.**
+- A conexão Supabase **Karaoke** autorizou acesso a `zpoxuqjmjgxlxvwdzwps`, status `ACTIVE_HEALTHY`.
+- SQL `KARAOKE-DESTINO-SCHEMA.sql` aplicado: 7 tabelas, 7 políticas de RLS ativadas, bucket `ks-media` privado (25 MB por arquivo).
+- Catálogo copiado integralmente da origem: **339 entradas**, sendo **33 karaokês elegíveis**.
+- Histórico de rankings copiado integralmente da origem: **300 observações**.
+- Conferidos os GRANTs: anônimo lê somente catálogo e histórico públicos; não possui INSERT nessas tabelas.
+- Corrigida advertência de segurança em `public.rls_auto_enable()` revogando EXECUTE de PUBLIC/anon/authenticated.
+- **Novo Auth ainda possui 0 usuários.** As permissões administrativas e familiares precisarão ser reatribuídas após configurar uma conta no novo projeto.
+- **Nenhum usuário, senha ou sessão Auth foi migrado**; nenhum arquivo privado foi copiado (origem tinha 0 músicas/0 objetos privados).
+- **A URL e a chave publicável do site/APK continuam apontando para a origem**, assim como o Secret do GitHub Actions. Não efetuar cutover antes de concluir Auth e testar.
+- As rotinas de GitHub Actions já suportam a variável `KARAOKE_SUPABASE_URL`, mas ainda não foi configurada para o destino.
+
+Próxima ação: criar/convidar uma conta no Authentication → Users do **novo** projeto, confirmar o e-mail, atribuí-la a `ks_admins` e `ks_family` no destino, configurar as URLs de recuperação, depois validar login e só então alternar o aplicativo e os Secrets.
+
+---
+
 **Origem (continua em produção):** cxufykhucwzexcogxull — projeto anuncios-ml.  
 **Destino planejado:** zpoxuqjmjgxlxvwdzwps — projeto karaoke-show.  
-**Estado:** arquivos preparados, NÃO executados no destino. O aplicativo não foi redirecionado.
+**Estado atual:** banco, políticas e dados migrados; Auth e redirecionamento do aplicativo pendentes.
 
 ## Inventário da origem
 
@@ -15,7 +33,7 @@
 
 ## 1. Conexão
 
-A integração Supabase precisa listar o projeto novo antes da migração. O erro observado foi "link_id must identify an eligible linked account"; portanto as operações SQL ainda não puderam ser executadas pela integração.
+A integração Supabase já lista o novo projeto. O erro de vínculo anterior foi resolvido ao selecionar a conexão Karaoke.
 
 Reautorize a conta/organização Moraes Tech em ChatGPT → Configurações → Plugins → Supabase. Não forneça senhas nem a service_role por chat.
 
