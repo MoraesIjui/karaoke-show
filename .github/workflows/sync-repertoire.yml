@@ -35,7 +35,7 @@ jobs:
         run: node tools/sync-repertoire.mjs
       - name: Publicar metadados no banco Supabase (opcional)
         env:
-          SUPABASE_URL: https://cxufykhucwzexcogxull.supabase.co
+          SUPABASE_URL: ${{ vars.KARAOKE_SUPABASE_URL || 'https://cxufykhucwzexcogxull.supabase.co' }}
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_SUPABASE_SERVICE_ROLE_KEY }}
         run: |
           if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
