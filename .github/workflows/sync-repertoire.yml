@@ -33,16 +33,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           JAMENDO_CLIENT_ID: ${{ secrets.JAMENDO_CLIENT_ID }}
         run: node tools/sync-repertoire.mjs
-      - name: Publicar metadados no banco Supabase (opcional)
-        env:
-          SUPABASE_URL: https://zpoxuqjmjgxlxvwdzwps.supabase.co
-          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY }}
-        run: |
-          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
-            echo "Novo Supabase aguardando KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY. Índices locais continuam funcionando."
-          else
-            node tools/sync-catalog-db.mjs
-          fi
       - name: Salvar somente índice público
         run: |
           git config user.name "github-actions[bot]"
@@ -52,6 +42,25 @@ jobs:
             echo "Catálogo sem alterações."
           else
             git commit -m "data(repertoire): sincronizar índice diário de músicas licenciadas [skip ci]"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main || { git rebase --abort || true; exit 1; }
+              if git push origin HEAD:main; then
+                break
+              fi
+              if [ "$attempt" -eq 5 ]; then
+                echo "Não foi possível publicar após cinco tentativas."
+                exit 1
+              fi
+              sleep "$((attempt * 3))"
+            done
+          fi
+      - name: Publicar metadados no banco Supabase (opcional)
+        env:
+          SUPABASE_URL: https://zpoxuqjmjgxlxvwdzwps.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          if [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then
+            echo "Novo Supabase aguardando KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY. Índices locais continuam funcionando."
+          else
+            node tools/sync-catalog-db.mjs
           fi
