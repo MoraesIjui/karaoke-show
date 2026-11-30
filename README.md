@@ -29,7 +29,7 @@ O Supabase agora possui tabelas de catálogo musical, posições nos rankings, f
 
 A tela **Hits e lançamentos** permite acompanhar músicas em alta, lançamentos recentes e um ranking anual parcial, com a data de início do monitoramento. O Supabase fornece o catálogo central de metadados enquanto o GitHub continua disponibilizando índices offline.
 
-Para ativar a gravação automática no banco após cada atualização do GitHub Actions, configure o Secret **KARAOKE_SUPABASE_SERVICE_ROLE_KEY**. Veja [docs/BANCO-DE-MUSICAS.md](docs/BANCO-DE-MUSICAS.md) para instruções seguras.
+O aplicativo utiliza o **Supabase dedicado Karaoke** (`zpoxuqjmjgxlxvwdzwps`), com 339 referências e 300 observações migradas. Para atualizar o banco automaticamente, configure o novo Secret **KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY** com a `service_role` do projeto dedicado. Veja [docs/BANCO-DE-MUSICAS.md](docs/BANCO-DE-MUSICAS.md) para instruções seguras.
 
 ## UltraStar: letras, áudio e notas de referência
 
