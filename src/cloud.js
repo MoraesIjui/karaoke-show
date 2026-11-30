@@ -3,8 +3,13 @@ import { parseLrc, parseNoteMap, addNotesToLines, fileAudioDuration } from './im
 import { isMidiName, parseMidiFile, midiLyricsToLrc } from './midi.js';
 const KEY='karaoke-show-session-v2:'+new URL(CLOUD.url).hostname;
 const REST=CLOUD.url+'/rest/v1', STORAGE=CLOUD.url+'/storage/v1/object';
-function session(){try{return JSON.parse(localStorage.getItem(KEY)||'null');}catch{return null;}}
-function save(s){if(s)localStorage.setItem(KEY,JSON.stringify(s));else localStorage.removeItem(KEY);}
+// Browser session is temporary; native WebView retains the session.
+export function requiresWebLogin(locationObject=globalThis.location){
+ return ['http:','https:'].includes(locationObject?.protocol) && locationObject.hostname!=='appassets.androidplatform.net';
+}
+function authStorage(){return requiresWebLogin()?globalThis.sessionStorage:globalThis.localStorage;}
+function session(){try{return JSON.parse(authStorage().getItem(KEY)||'null');}catch{return null;}}
+function save(s){if(s)authStorage().setItem(KEY,JSON.stringify(s));else authStorage().removeItem(KEY);}
 function errorMessage(x,f){return x?.msg||x?.error_description||x?.message||x?.error||f;}
 async function query(url,opts={}){
  const headers={apikey:CLOUD.key,...opts.headers};

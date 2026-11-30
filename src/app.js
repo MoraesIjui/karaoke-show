@@ -16,11 +16,15 @@ import { midi4youSuggestions, midi4youGenres, midi4youSongUrl, filterMidi4YouSon
 import { parseLrc, parseNoteMap, addNotesToLines, fileAudioDuration } from './importer.js';
 import { DEFAULT_SETTINGS, readLocal, persistLocal, listImports, saveImport, removeImport, cleanSinger } from './storage.js';
 import { installRemoteNavigation } from './remote.js';
-import { fetchCloudSongs, cloudUser, loginFamily, logoutAdmin, verifyAdmin, uploadCloudSong, sendPasswordRecovery, consumePasswordRecoveryRedirect, updatePasswordFromRecovery } from './cloud.js';
+import { fetchCloudSongs, cloudUser, loginFamily, logoutAdmin, verifyAdmin, verifyFamily, requiresWebLogin, uploadCloudSong, sendPasswordRecovery, consumePasswordRecoveryRedirect, updatePasswordFromRecovery } from './cloud.js';
 
 const app = document.getElementById('app');
 const data = readLocal();
 const mic = new Microphone();
+const webLoginRequired = requiresWebLogin();
+let webAuthorized = false;
+let catalogsStarted = false;
+function webLocked(){return webLoginRequired && (!webAuthorized || !cloudUser());}
 const state = {
   page: 'home', selectedId: originals[0].id, imported: [], search: '', filter: 'Todas',
   showHelp: false, data, engine: null, session: null, playingSong: null,
@@ -94,7 +98,7 @@ function sidebar() {
     <div class="side-footer">v0.1 • First Stage<br/>Funciona offline após instalar</div></aside>`;
 }
 function topbar() {
-  return `<header class="topbar"><div class="topbar-location">${svg('monitor', 17)} <span>SEU PALCO DIGITAL</span></div><div class="topbar-end"><span class="connection ${navigator.onLine ? '' : 'offline'}">● ${navigator.onLine ? 'PRONTO PARA O SHOW' : 'MODO OFFLINE'}</span><button class="avatar" data-action="navigate" data-page="ranking" aria-label="Abrir ranking">${svg('user', 20)}</button></div></header>`;
+  return `<header class="topbar"><div class="topbar-location">${svg('monitor', 17)} <span>SEU PALCO DIGITAL</span></div><div class="topbar-end">${webLoginRequired ? '<button class="btn btn-outline" data-action="cloud-logout">Sair</button>' : ''}<span class="connection ${navigator.onLine ? '' : 'offline'}">● ${navigator.onLine ? 'PRONTO PARA O SHOW' : 'MODO OFFLINE'}</span><button class="avatar" data-action="navigate" data-page="ranking" aria-label="Abrir ranking">${svg('user', 20)}</button></div></header>`;
 }
 function card(song, compact = false) {
   const imported = song.source === 'import';
@@ -106,7 +110,7 @@ function card(song, compact = false) {
 }
 function renderHome() {
   const hasHistory = data.results.length > 0;
-  return `<section class="home"><div class="welcome"><div><span class="eyebrow">✧ BEM-VINDO AO SEU PALCO</span><h1>O show começa<br/>com a <span class="gradient-text">sua voz.</span></h1><p>Transforme qualquer tela em um grande palco. Escolha uma música, solte a voz e alcance a maior pontuação.</p><div class="hero-actions"><button class="btn btn-primary" data-action="navigate" data-page="songs">${svg('play', 19)} Começar a cantar ${svg('arrow', 19)}</button><button class="btn btn-outline" data-action="navigate" data-page="queue">${svg('queue', 19)} Montar uma fila</button></div><div class="hero-tag">${svg('check', 16)} Músicas originais • Offline • Sem cadastro</div></div>
+  return `<section class="home"><div class="welcome"><div><span class="eyebrow">✧ BEM-VINDO AO SEU PALCO</span><h1>O show começa<br/>com a <span class="gradient-text">sua voz.</span></h1><p>Transforme qualquer tela em um grande palco. Escolha uma música, solte a voz e alcance a maior pontuação.</p><div class="hero-actions"><button class="btn btn-primary" data-action="navigate" data-page="songs">${svg('play', 19)} Começar a cantar ${svg('arrow', 19)}</button><button class="btn btn-outline" data-action="navigate" data-page="queue">${svg('queue', 19)} Montar uma fila</button></div><div class="hero-tag">${svg('check', 16)} Músicas originais • ${webLoginRequired ? 'Acesso familiar' : 'Offline • Sem cadastro'}</div></div>
     <div class="hero-art" aria-hidden="true"><span class="halo halo-one"></span><span class="halo halo-two"></span><span class="hero-mic">${svg('mic', 124)}</span><div class="floating-note note-a">♪</div><div class="floating-note note-b">♫</div><div class="floating-note note-c">✧</div><div class="hero-eq">${[18,29,40,22,50,66,29,46,18,57,34,24,43,53,20].map(h=>`<i style="height:${h}%"></i>`).join('')}</div></div></div>
     <div class="metrics"><div class="metric">${svg('music', 24)}<div><b>${songs().length}</b><span>Músicas disponíveis</span></div></div><div class="metric">${svg('trophy', 24)}<div><b>${formatPoints(bestResult())}</b><span>Maior pontuação</span></div></div><div class="metric">${svg('user', 24)}<div><b>${singersCount()}</b><span>Vozes no ranking</span></div></div><div class="metric">${svg('queue', 24)}<div><b>${data.queue.length}</b><span>Na fila do show</span></div></div></div>
     <div class="row-heading"><div><span class="eyebrow">FEITO PARA CANTAR</span><h2>Escolha seu próximo hit</h2></div><button class="text-button" data-action="navigate" data-page="songs">Ver todas ${svg('arrow', 18)}</button></div>
@@ -213,7 +217,7 @@ function renderSettings() {
     <div class="setting-row"><div><strong>Compensação de atraso</strong><p>Corrige a diferença entre microfone e reprodução.</p></div><label class="range-field"><input data-setting="latencyMs" type="range" min="-300" max="300" step="10" value="${s.latencyMs}"/><output id="latency-label">${s.latencyMs} ms</output></label></div>
     <div class="setting-row"><div><strong>Reduzir animações</strong><p>Indicado para TV Boxes com processadores antigos.</p></div><label class="switch"><input type="checkbox" data-setting="reducedMotion" ${s.reducedMotion?'checked':''}/><span></span></label></div>
     <div class="microphone-meter" ${mic.connected?'':'hidden'}><span>${svg('mic',17)} Sinal do microfone</span><div class="meter-track"><div class="meter-fill" id="mic-meter"></div></div><span id="mic-note">Aguardando voz…</span></div></section></div>
-    <section class="panel compatibility"><div class="panel-heading">${svg('monitor',23)}<div><h2>Compatibilidade e privacidade</h2><p>Preparado para navegador, PWA e evolução Android TV.</p></div></div><div class="compat-items"><span>${svg('check',18)} Sem cadastro obrigatório</span><span>${svg('check',18)} Sem enviar áudio a servidores</span><span>${svg('check',18)} Funciona sem internet após instalar</span><span>${svg('check',18)} Navegação por controle remoto</span></div><p class="small-muted">O microfone depende de permissão, HTTPS/localhost e suporte do dispositivo. Pontuação também depende de nota-alvo válida. Bluetooth e áudio via HDMI podem adicionar atraso.</p></section>`;
+    <section class="panel compatibility"><div class="panel-heading">${svg('monitor',23)}<div><h2>Compatibilidade e privacidade</h2><p>Preparado para navegador, PWA e evolução Android TV.</p></div></div><div class="compat-items"><span>${svg('check',18)} ${webLoginRequired ? 'Acesso familiar autorizado' : 'Sem cadastro obrigatório'}</span><span>${svg('check',18)} Sem enviar áudio a servidores</span><span>${svg('check',18)} Funciona sem internet após instalar</span><span>${svg('check',18)} Navegação por controle remoto</span></div><p class="small-muted">O microfone depende de permissão, HTTPS/localhost e suporte do dispositivo. Pontuação também depende de nota-alvo válida. Bluetooth e áudio via HDMI podem adicionar atraso.</p></section>`;
 }
 
 /** Descoberta editorial; não inclui nem reproduz arquivos de terceiros. */
@@ -334,15 +338,21 @@ function renderImport() {
   ${renderZipReport()}
   ${state.imported.length ? `<div class="row-heading"><h2>Músicas importadas (${state.imported.length})</h2></div><div class="imported-list">${state.imported.map(s=>`<div class="queue-row"><span class="queue-music-icon">${svg('music',23)}</span><div class="queue-row-content"><h3>${esc(s.title)}</h3><p>${esc(s.artist)} · ${timeLabel(s.duration)}</p></div><button class="btn btn-soft" data-action="select-song" data-id="${esc(s.id)}">Cantar</button><button class="icon-button danger" data-action="delete-import" data-id="${esc(s.id)}" aria-label="Excluir ${esc(s.title)}">${svg('trash',18)}</button></div>`).join('')}</div>` : ''}`;
 }
+function renderAuthForms(){
+  const signin = `<form id="cloud-login-form" class="import-form"><label>E-mail autorizado<input type="email" name="email" class="text-input" autocomplete="username" required/></label><label>Senha<input type="password" name="password" class="text-input" autocomplete="current-password" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Entrar</button></form><button type="button" class="btn btn-outline" data-action="cloud-recovery-toggle">Esqueci minha senha</button><p class="small-muted">A senha é da conta de usuário Supabase Auth, não a do painel Supabase.</p>`;
+  const recoverRequest = `<p class="muted">Enviaremos um link de recuperação por e-mail. Se sua conta for usada por outro aplicativo neste projeto Supabase, a troca de senha também afetará esse login.</p><form id="cloud-recovery-email-form" class="import-form"><label>E-mail cadastrado<input type="email" name="email" class="text-input" autocomplete="email" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Enviar link de recuperação</button></form><button type="button" class="btn btn-outline" data-action="cloud-recovery-toggle">Voltar ao login</button>`;
+  const recoverSent = `<p class="muted" role="status">Se este e-mail estiver cadastrado, você receberá um link para definir uma nova senha. Confira também a pasta Spam. O link deve abrir este site.</p><button class="btn btn-outline" data-action="cloud-recovery-toggle">Voltar ao login</button>`;
+  const recoverUpdate = `<p class="muted">Link confirmado. Escolha uma nova senha de 10 a 72 caracteres.</p><form id="cloud-recovery-password-form" class="import-form"><label>Nova senha<input type="password" name="password" class="text-input" autocomplete="new-password" minlength="10" maxlength="72" required/></label><label>Confirme a senha<input type="password" name="confirm" class="text-input" autocomplete="new-password" minlength="10" maxlength="72" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Salvar nova senha</button></form>`;
+  return state.cloudRecoveryMode==='ready'?recoverUpdate:state.cloudRecoveryMode==='request'?recoverRequest:state.cloudRecoveryMode==='sent'?recoverSent:signin;
+}
+function renderWebLogin(){
+  return `<main class="auth-gate"><section class="panel auth-panel"><div class="brand"><span class="brand-icon">${svg('mic',26)}</span><span class="brand-name">KARAOKE<br/><strong>SHOW</strong></span></div><h1>Acesso familiar</h1><p class="muted">Entre com sua conta autorizada para acessar o Karaoke Show.</p>${state.cloudError?'<p class="muted" role="alert">'+esc(state.cloudError)+'</p>':''}${renderAuthForms()}</section></main>`;
+}
 function renderCloud() {
   const user = cloudUser();
   const status = state.cloudError ? `<p class="small-muted" role="status">${esc(state.cloudError)}</p>` :
     !user ? '<p class="small-muted">Entre com uma conta autorizada para acessar as músicas privadas.</p>' :
     `<p class="small-muted">${state.cloudSongs.length} músicas disponíveis para a família, no site e no APK.</p>`;
-  const signin = `<form id="cloud-login-form" class="import-form"><label>E-mail autorizado<input type="email" name="email" class="text-input" autocomplete="username" required/></label><label>Senha<input type="password" name="password" class="text-input" autocomplete="current-password" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Entrar</button></form><button type="button" class="btn btn-outline" data-action="cloud-recovery-toggle">Esqueci minha senha</button><p class="small-muted">A senha é da conta de usuário Supabase Auth, não a do painel Supabase.</p>`;
-  const recoverRequest = `<p class="muted">Enviaremos um link de recuperação por e-mail. Se sua conta for usada por outro aplicativo neste projeto Supabase, a troca de senha também afetará esse login.</p><form id="cloud-recovery-email-form" class="import-form"><label>E-mail cadastrado<input type="email" name="email" class="text-input" autocomplete="email" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Enviar link de recuperação</button></form><button type="button" class="btn btn-outline" data-action="cloud-recovery-toggle">Voltar ao login</button>`;
-  const recoverSent = `<p class="muted" role="status">Se este e-mail estiver cadastrado, você receberá um link para definir uma nova senha. Confira também a pasta Spam. O link deve abrir este site.</p><button class="btn btn-outline" data-action="cloud-recovery-toggle">Voltar ao login</button>`;
-  const recoverUpdate = `<p class="muted">Link confirmado. Escolha uma nova senha de 10 a 72 caracteres.</p><form id="cloud-recovery-password-form" class="import-form"><label>Nova senha<input type="password" name="password" class="text-input" autocomplete="new-password" minlength="10" maxlength="72" required/></label><label>Confirme a senha<input type="password" name="confirm" class="text-input" autocomplete="new-password" minlength="10" maxlength="72" required/></label><button type="submit" class="btn btn-primary" ${state.cloudBusy?'disabled':''}>Salvar nova senha</button></form>`;
   const admin = `<p class="muted">Administrador da família: ${esc(user?.email)}</p><form id="cloud-upload-form" class="import-form">
   <label>Título<input class="text-input" name="title" maxlength="100" required/></label>
   <label>Artista<input class="text-input" name="artist" maxlength="100" required/></label>
@@ -357,7 +367,7 @@ function renderCloud() {
   <div class="import-columns"><section class="panel"><h2>${state.cloudAdmin?'Publicar música':'Músicas da família'}</h2>
   <p class="muted">O catálogo é privado: somente contas da família autorizadas podem visualizar e ouvir. O administrador pode enviar arquivos.</p>
   ${status}<button class="btn btn-outline" data-action="cloud-refresh">Atualizar catálogo</button>
-  ${state.cloudRecoveryMode==='ready'?recoverUpdate:state.cloudRecoveryMode==='request'?recoverRequest:state.cloudRecoveryMode==='sent'?recoverSent:state.cloudAdmin?admin:user?`<p class="muted">Acesso familiar somente para ouvir. Peça ao administrador para enviar novas músicas.</p><button class="btn btn-outline" data-action="cloud-logout">Sair</button>`:signin}
+  ${state.cloudRecoveryMode?renderAuthForms():state.cloudAdmin?admin:user?`<p class="muted">Acesso familiar somente para ouvir. Peça ao administrador para enviar novas músicas.</p><button class="btn btn-outline" data-action="cloud-logout">Sair</button>`:renderAuthForms()}
   </section><aside class="import-notes"><div class="mini-panel"><h3>Biblioteca particular</h3><p>O site e o APK consultam o mesmo armazenamento privado. Entre com sua conta em cada aparelho; os arquivos online exigem internet.</p></div>
   <div class="mini-panel"><h3>Pontuação</h3><p>MIDI/KAR reproduzem instrumentos e podem incluir letra. A pontuação exige mapa de notas compatível e microfone; sem ele, o modo é livre.</p></div>
   <div class="mini-panel"><h3>Direitos autorais</h3><p>Use apenas arquivos que você tenha autorização para compartilhar em família. Mesmo em ambiente privado, os direitos musicais continuam válidos.</p></div></aside></div>`;
@@ -387,6 +397,7 @@ function renderResult() {
 }
 function render() {
   document.body.classList.toggle('reduced-motion', !!data.settings.reducedMotion);
+  if (webLocked()) { app.innerHTML = renderWebLogin(); return; }
   if (state.page === 'player') app.innerHTML = renderPlayer();
   else if (state.page === 'result') app.innerHTML = renderResult();
   else {
@@ -827,6 +838,7 @@ async function maybeAutoInstall() {
 }
 
 async function handleAction(action, el) {
+  if (webLocked() && action !== 'cloud-recovery-toggle') return;
   switch (action) {
     case 'navigate': setPage(el.dataset.page); break;
     case 'cloud-refresh': await refreshCloud(true); break;
@@ -853,7 +865,7 @@ async function handleAction(action, el) {
     case 'repertoire-install-batch': await handleRepertoireInstall(null); break;
     case 'midi4you-filter': state.midi4youGenre=el.dataset.genre || 'Todas'; render(); break;
     case 'cloud-recovery-toggle': state.cloudRecoveryMode = state.cloudRecoveryMode ? '' : 'request'; state.cloudError=''; render(); break;
-    case 'cloud-logout': logoutAdmin(); state.cloudAdmin = false; state.cloudSongs=[]; state.cloudError=''; render(); break;
+    case 'cloud-logout': logoutAdmin(); webAuthorized=false; state.cloudAdmin = false; state.cloudSongs=[]; state.cloudError=''; state.cloudRecoveryMode=''; if(webLoginRequired) setPage('home'); else render(); break;
     case 'select-song': goSong(el.dataset.id); break;
     case 'filter': state.filter = el.dataset.filter; render(); break;
     case 'toggle-mic': await connectMic(); break;
@@ -917,6 +929,7 @@ app.addEventListener('change',event=>{
     maybeAutoInstall().catch(error=>notify('Instalação automática: '+error.message,'error'));
 });
 app.addEventListener('submit', event => {
+  if(webLocked() && !['cloud-login-form','cloud-recovery-email-form','cloud-recovery-password-form'].includes(event.target.id)){event.preventDefault();return;}
   if (event.target.id === 'import-form') { event.preventDefault(); handleImport(event.target); }
   if (event.target.id === 'zip-import-form') { event.preventDefault(); handleZipImport(event.target); }
   if (event.target.id === 'ultrastar-zip-form') { event.preventDefault(); handleUltraStarZip(event.target); }
@@ -981,8 +994,8 @@ async function refreshCloud(feedback = false) {
 async function handleCloudLogin(form) {
   if (state.cloudBusy) return;
   const values = new FormData(form); state.cloudBusy = true;
-  try { const member=await loginFamily(String(values.get('email')),String(values.get('password'))); state.cloudAdmin = member.admin; await refreshCloud(); notify(member.admin ? 'Administrador autenticado.' : 'Acesso familiar autorizado.'); }
-  catch (err) { state.cloudAdmin = false; notify(err.message,'error'); }
+  try { const member=await loginFamily(String(values.get('email')),String(values.get('password'))); state.cloudAdmin = member.admin; webAuthorized=true; state.cloudError=''; state.cloudRecoveryMode=''; if(webLoginRequired) state.page='home'; await refreshCloud(); await loadCatalogs(); notify(member.admin ? 'Administrador autenticado.' : 'Acesso familiar autorizado.'); }
+  catch (err) { state.cloudAdmin = false; webAuthorized=false; state.cloudError=err.message; notify(err.message,'error'); }
   finally { state.cloudBusy = false; render(); }
 }
 async function handleRecoveryEmail(form) {
@@ -1023,6 +1036,11 @@ async function handleCloudUpload(form) {
   } catch (err) { notify('Falha ao publicar: '+err.message,'error'); }
   finally { state.cloudBusy = false; render(); }
 }
+async function loadCatalogs(){
+  if(catalogsStarted || webLocked() || location.protocol==='file:')return;
+  catalogsStarted=true;
+  await Promise.all([loadRepertoireIndex(false),loadMusicTrends(false),loadCentralMusicDB()]);
+}
 async function boot() {
   const recovery = await consumePasswordRecoveryRedirect();
   if (recovery) {
@@ -1032,12 +1050,14 @@ async function boot() {
   }
   try { state.imported = await listImports(); }
   catch (err) { notify(`Armazenamento de músicas indisponível: ${err.message}`, 'error'); }
-  render();
-  if (cloudUser()) { try { state.cloudAdmin = await verifyAdmin(); } catch {} }
-  await refreshCloud();
-  if(location.protocol!=='file:'){
-    await Promise.all([loadRepertoireIndex(false),loadMusicTrends(false),loadCentralMusicDB()]);
+  if (cloudUser() && !recovery) {
+    try {
+      if(webLoginRequired){webAuthorized=await verifyFamily(); if(!webAuthorized) logoutAdmin();}
+      state.cloudAdmin=await verifyAdmin();
+    } catch { if(webLoginRequired){webAuthorized=false; state.cloudError='Não foi possível validar a sessão. Entre novamente.'; } }
   }
+  render();
+  if(!webLocked()) {await refreshCloud(); await loadCatalogs();}
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }

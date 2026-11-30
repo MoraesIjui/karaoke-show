@@ -186,3 +186,6 @@
 .rep-db-count strong{color:var(--ink)}
 @media(max-width:880px){.trend-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.trend-grid{grid-template-columns:1fr}}
 @media(max-width:550px){.trend-panel{padding:15px}.trend-filters{grid-template-columns:1fr}.trend-overview{grid-template-columns:1fr}}
+
+/* Autenticação exclusiva do navegador. */
+.auth-gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 24%,#34215f,#090b19 64%)}.auth-panel{width:min(100%,420px);box-sizing:border-box;padding:32px;box-shadow:0 18px 70px #0006}.auth-panel .brand{margin-bottom:28px}.auth-panel h1{margin:0 0 10px;font-size:26px}.auth-panel .import-form{margin-bottom:18px}.auth-panel .btn{width:100%;justify-content:center}.auth-panel .small-muted{margin-top:14px}
