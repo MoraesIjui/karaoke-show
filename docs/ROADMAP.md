@@ -2,6 +2,19 @@
 
 > **Contexto consolidado em 17/11/2026:** referências de [11 repositórios de karaokê no GitHub](REFERENCIAS-GITHUB-KARAOKE.md) foram adicionadas ao planejamento. A lista abaixo é histórica e não reflete integralmente os recursos já entregues. O projeto passou a ter finalidade **pessoal/familiar**, sem distribuição comercial planejada.
 
+## Banco de músicas, tendências e lançamentos — 30/11/2026
+
+- [x] Banco de músicas Supabase com quatro tabelas protegidas por RLS
+- [x] Carga inicial de 239 músicas e 200 posições monitoradas
+- [x] Leitura do catálogo central pelo aplicativo com chave publicável
+- [x] Tela de hits atuais, lançamentos e ranking anual parcial
+- [x] Sincronizador de metadados PostgreSQL preparado no GitHub Actions
+- [ ] Configurar Secret KARAOKE_SUPABASE_SERVICE_ROLE_KEY no GitHub para ativar escrita recorrente
+- [ ] Sincronizar favoritos pessoais com o login do Supabase
+- [ ] Testar áudio, armazenamento e reprodução na TV Box
+
+Documentação: [BANCO-DE-MUSICAS.md](BANCO-DE-MUSICAS.md).
+
 ## Central de repertório automático — novembro de 2026
 
 - [x] Índice de metadados UltraStar Creative Commons atualizado diariamente
