@@ -189,3 +189,5 @@
 
 /* Autenticação exclusiva do navegador. */
 .auth-gate{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 50% 24%,#34215f,#090b19 64%)}.auth-panel{width:min(100%,420px);box-sizing:border-box;padding:32px;box-shadow:0 18px 70px #0006}.auth-panel .brand{margin-bottom:28px}.auth-panel h1{margin:0 0 10px;font-size:26px}.auth-panel .import-form{margin-bottom:18px}.auth-panel .btn{width:100%;justify-content:center}.auth-panel .small-muted{margin-top:14px}
+
+.br-player{margin-top:20px}.br-player iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin:12px 0;background:#080910}.br-search .filters{margin:18px 0;display:flex;flex-wrap:wrap;gap:8px}.br-search a.filter{text-decoration:none}.br-search .import-form{max-width:650px}

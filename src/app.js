@@ -18,7 +18,11 @@ import { DEFAULT_SETTINGS, readLocal, persistLocal, listImports, saveImport, rem
 import { installRemoteNavigation } from './remote.js';
 import { fetchCloudSongs, cloudUser, loginFamily, logoutAdmin, verifyAdmin, verifyFamily, requiresWebLogin, uploadCloudSong, sendPasswordRecovery, consumePasswordRecoveryRedirect, updatePasswordFromRecovery } from './cloud.js';
 
+import { brazilianSongs,brazilianGenres,parseVideoId,embedUrl,searchUrl,catalogLinks } from './brazilian-karaoke.js';
+
 const app = document.getElementById('app');
+let brazilianVideo='';
+let brazilianTitle='';
 const data = readLocal();
 const mic = new Microphone();
 const webLoginRequired = requiresWebLogin();
@@ -93,7 +97,7 @@ function navItem(id, label, icon) { return `<button type="button" class="nav-lin
 function sidebar() {
   return `<aside class="sidebar"><div class="brand"><span class="brand-icon">${svg('mic', 26)}</span><span class="brand-name">KARAOKE<br/><strong>SHOW</strong></span></div>
     <div class="sidebar-label">MENU PRINCIPAL</div><nav aria-label="Menu principal" class="nav-list">
-    ${navItem('home', 'Início', 'home')}${navItem('songs', 'Explorar músicas', 'music')}${navItem('queue', 'Fila de apresentações', 'queue')}${navItem('ranking', 'Ranking', 'trophy')}${navItem('cloud', 'Biblioteca da família', 'upload')}${navItem('repertoire', 'Repertório automático', 'music')}${navItem('trends', 'Hits e lançamentos', 'music')}${navItem('midi4you', 'Descobrir MIDI', 'music')}${navItem('family-remote', 'Controle pelo celular', 'monitor')}${navItem('settings', 'Configurações', 'settings')}</nav>
+    ${navItem('home', 'Início', 'home')}${navItem('songs', 'Explorar músicas', 'music')}${navItem('brazilian', 'Karaokê brasileiro', 'music')}${navItem('queue', 'Fila de apresentações', 'queue')}${navItem('ranking', 'Ranking', 'trophy')}${navItem('cloud', 'Biblioteca da família', 'upload')}${navItem('repertoire', 'Repertório automático', 'music')}${navItem('trends', 'Hits e lançamentos', 'music')}${navItem('midi4you', 'Descobrir MIDI', 'music')}${navItem('family-remote', 'Controle pelo celular', 'monitor')}${navItem('settings', 'Configurações', 'settings')}</nav>
     <div class="sidebar-spacer"></div><div class="sidebar-promo"><span class="promo-spark">✦</span><strong>Sua sala, seu palco.</strong><p>Cante, pontue e desafie seus amigos. Sem assinatura.</p><button data-action="navigate" data-page="import" class="subtle-link">${svg('plus',16)} Importar música</button></div>
     <div class="side-footer">v0.1 • First Stage<br/>Funciona offline após instalar</div></aside>`;
 }
@@ -118,11 +122,17 @@ function renderHome() {
     <div class="feature-strip"><div class="feature-mark">${svg('mic', 24)}</div><div><strong>${hasHistory ? 'Que tal bater seu recorde?' : 'Pontuação real, não aleatória.'}</strong><p>O sistema compara sua afinação ao mapa de notas. Para pontuar, conecte um microfone e escolha uma faixa com notas.</p></div><button class="btn btn-ghost" data-action="navigate" data-page="settings">Configurar áudio ${svg('arrow', 17)}</button></div>
   </section>`;
 }
+function renderBrazilian(){
+  const player=brazilianVideo?'<section class="panel br-player"><h2>'+esc(brazilianTitle||'Karaokê online')+'</h2><iframe id="br-video" data-video="'+esc(brazilianVideo)+'" title="Player oficial do YouTube" src="'+esc(embedUrl(brazilianVideo))+'" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><div class="hero-actions"><button class="btn btn-outline" data-action="br-close">Fechar vídeo</button><a class="btn btn-outline" href="https://www.youtube.com/watch?v='+esc(brazilianVideo)+'" target="_blank" rel="noopener noreferrer">Abrir no YouTube</a></div></section>':'';
+  return header('Karaokê brasileiro','Sucessos nacionais, vídeos com letra e repertórios de vários ritmos.')+
+    '<section class="panel br-search"><h2>Encontre a música que quer cantar</h2><form id="br-search-form" class="import-form"><label>Música ou artista<input name="query" class="text-input" required placeholder="Ex.: Os Serranos, Jorge e Mateus, Raça Negra"></label><button class="btn btn-primary" type="submit">Buscar karaokê no YouTube</button></form><div class="filters">'+brazilianGenres.map(g=>'<a class="filter" target="_blank" rel="noopener noreferrer" href="'+esc(searchUrl(g))+'">'+esc(g)+'</a>').join('')+'</div><form id="br-video-form" class="import-form"><label>Link de karaokê do YouTube<input name="video" class="text-input" required placeholder="Cole aqui o link encontrado"></label><button class="btn btn-outline" type="submit">Reproduzir dentro do Karaoke Show</button></form><p class="small-muted">Reprodução online pelo player oficial; anúncios e restrições do canal são mantidos. Sem pontuação nativa para vídeos externos.</p></section>'+player+
+    '<div class="row-heading"><h2>Sucessos selecionados</h2></div><div class="queue-list">'+brazilianSongs.map(s=>'<div class="queue-row"><span class="queue-music-icon">'+svg('music',24)+'</span><div class="queue-row-content"><h3>'+esc(s.title)+'</h3><p>'+esc(s.artist)+' · '+esc(s.genre)+'</p></div><button class="btn btn-primary" data-action="br-play" data-video="'+esc(s.id)+'" data-title="'+esc(s.title)+'">Cantar</button></div>').join('')+'</div><div class="row-heading"><h2>Mais repertórios nacionais</h2></div><div class="panel">'+catalogLinks.map(c=>'<p><a class="btn btn-outline" href="'+esc(c.url)+'" target="_blank" rel="noopener noreferrer">'+esc(c.label)+'</a></p>').join('')+'</div>';
+}
 function renderSongs() {
   const genres = ['Todas', ...new Set(songs().map(song => song.genre || 'Minhas músicas'))];
   const filtered = songs().filter(song => (state.filter === 'Todas' || song.genre === state.filter) && `${song.title} ${song.artist} ${song.genre}`.toLocaleLowerCase('pt-BR').includes(state.search.toLocaleLowerCase('pt-BR')));
   return `${header('Biblioteca de músicas', 'Encontre seu ritmo e prepare sua melhor apresentação.')}
-  <div class="library-tools"><label class="search-box">${svg('music')}<input id="song-search" autocomplete="off" type="search" placeholder="Buscar música, artista ou estilo…" value="${esc(state.search)}" aria-label="Buscar músicas"/></label><button class="btn btn-outline" data-action="navigate" data-page="import">${svg('upload',18)} Importar música</button><button class="btn btn-outline" data-action="navigate" data-page="cloud">Catálogo online</button></div>
+  <div class="hero-actions"><button class="btn btn-primary" data-action="navigate" data-page="brazilian">Karaokê brasileiro online</button></div><div class="library-tools"><label class="search-box">${svg('music')}<input id="song-search" autocomplete="off" type="search" placeholder="Buscar música, artista ou estilo…" value="${esc(state.search)}" aria-label="Buscar músicas"/></label><button class="btn btn-outline" data-action="navigate" data-page="import">${svg('upload',18)} Importar música</button><button class="btn btn-outline" data-action="navigate" data-page="cloud">Catálogo online</button></div>
   <div class="filters">${genres.map(g => `<button data-action="filter" data-filter="${esc(g)}" class="filter ${state.filter===g?'active':''}">${esc(g)}</button>`).join('')}</div>
   <div class="results-label">${filtered.length} ${filtered.length === 1 ? 'música encontrada' : 'músicas encontradas'}</div>
   ${filtered.length ? `<div class="song-grid">${filtered.map(song => card(song)).join('')}</div>` : `<div class="empty">${svg('music', 48)}<h3>Nenhuma música encontrada</h3><p>Tente outro termo ou importe seu próprio áudio com letra sincronizada.</p></div>`}`;
@@ -402,7 +412,7 @@ function render() {
   else if (state.page === 'result') app.innerHTML = renderResult();
   else {
     const body = {
-      home: renderHome, songs: renderSongs, queue: renderQueue, ranking: renderRanking,
+      home: renderHome, songs: renderSongs, brazilian: renderBrazilian, queue: renderQueue, ranking: renderRanking,
       settings: renderSettings, setup: renderSetup, import: renderImport, cloud: renderCloud, midi4you: renderMidi4You,
       repertoire: () => renderRepertoirePage({ index:state.repertoireIndex,prefs:state.repertoirePrefs,
         search:state.repertoireSearch,installed:state.imported,
@@ -413,7 +423,10 @@ function render() {
         busy:state.trendsBusy,progress:state.trendsProgress,header,esc }),
       'family-remote': renderFamilyRemote
     }[state.page] || renderHome;
+    const oldVideo=state.page==='brazilian'?document.getElementById('br-video'):null;
     app.innerHTML = `<div class="app-layout">${sidebar()}<div class="main-wrapper">${topbar()}<main class="page-content" id="main">${body()}</main></div></div>`;
+    const nextVideo=state.page==='brazilian'?document.getElementById('br-video'):null;
+    if(oldVideo&&nextVideo&&oldVideo.dataset.video===nextVideo.dataset.video)nextVideo.replaceWith(oldVideo);
   }
   if (state.page === 'setup' || state.page === 'settings') updateMeter();
   if (state.page === 'family-remote') showFamilyRemoteQr();
@@ -841,6 +854,8 @@ async function handleAction(action, el) {
   if (webLocked() && action !== 'cloud-recovery-toggle') return;
   switch (action) {
     case 'navigate': setPage(el.dataset.page); break;
+    case 'br-play': brazilianVideo=parseVideoId(el.dataset.video); brazilianTitle=el.dataset.title; render(); document.getElementById('br-video')?.scrollIntoView?.({block:'center'}); break;
+    case 'br-close': brazilianVideo=''; brazilianTitle=''; render(); break;
     case 'cloud-refresh': await refreshCloud(true); break;
     case 'install-ultrastar-demo': await handleDemoInstall([el.dataset.demo]); break;
     case 'install-ultrastar-demos': await handleDemoInstall(OPEN_TEST_SONGS.map(x=>x.id)); break;
@@ -930,6 +945,8 @@ app.addEventListener('change',event=>{
 });
 app.addEventListener('submit', event => {
   if(webLocked() && !['cloud-login-form','cloud-recovery-email-form','cloud-recovery-password-form'].includes(event.target.id)){event.preventDefault();return;}
+  if(event.target.id==='br-search-form'){event.preventDefault();const query=String(new FormData(event.target).get('query')||'').trim();if(query)window.open(searchUrl(query),'_blank','noopener,noreferrer');return;}
+  if(event.target.id==='br-video-form'){event.preventDefault();const id=parseVideoId(new FormData(event.target).get('video'));if(!id){notify('Informe um link válido do YouTube.','error');return;}brazilianVideo=id;brazilianTitle='Karaokê selecionado';render();document.getElementById('br-video')?.scrollIntoView?.({block:'center'});return;}
   if (event.target.id === 'import-form') { event.preventDefault(); handleImport(event.target); }
   if (event.target.id === 'zip-import-form') { event.preventDefault(); handleZipImport(event.target); }
   if (event.target.id === 'ultrastar-zip-form') { event.preventDefault(); handleUltraStarZip(event.target); }
