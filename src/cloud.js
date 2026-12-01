@@ -129,11 +129,18 @@ export async function fetchCloudSongs(){
  for(let i=0;i<rows.length;i+=6){
   const batch=await Promise.all(rows.slice(i,i+6).map(async r=>{
    const d=Number(r.duration),lines=r.lyrics_lrc?parseLrc(r.lyrics_lrc,d):[];
+   let ultra=null;
+   try {
+    const marker=String(r.lyrics_lrc||'').match(/\[ks-ultrastar:([A-Za-z0-9+/=]+)\]/);
+    if(marker){const parsed=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(marker[1]),c=>c.charCodeAt(0))));
+      if(Array.isArray(parsed.lines)&&parsed.lines.length&&parsed.lines.every(l=>typeof l.text==='string'&&Number.isFinite(l.start)&&Number.isFinite(l.end)&&Array.isArray(l.words)&&l.words.every(w=>typeof w.text==='string'&&Number.isFinite(w.start)&&Number.isFinite(w.end))))ultra=parsed;
+    }
+   }catch{}
    const notes=Array.isArray(r.notes_map)?parseNoteMap(r.notes_map,d):[];
    const url=await signedMediaUrl(r.storage_path,token);
    return {id:'cloud-'+r.id,source:'cloud',title:r.title,artist:r.artist,genre:r.genre||'Biblioteca da família',
     mood:'Privado',bpm:null,root:48,icon:'♫',accent:'#22c9b3',glow:'#5390f5',
-    midi:isMidiName(r.storage_path),duration:d,lines:addNotesToLines(lines,notes),audioUrl:url};
+    midi:isMidiName(r.storage_path),duration:d,lines:ultra?.lines||addNotesToLines(lines,notes),audioUrl:url,...(ultra?{ultraStar:true,bpm:ultra.bpm,licenseText:ultra.licenseText,originUrl:/^https:\/\/github\.com\/UltraStar-Deluxe\/songs\/tree\/master\//.test(ultra.originUrl)?ultra.originUrl:''}:{})};
   }));
   list.push(...batch);
  }

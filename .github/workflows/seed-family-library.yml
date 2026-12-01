@@ -1,0 +1,33 @@
+name: Publicar músicas abertas na biblioteca familiar
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/seed-family-library.yml'
+      - 'tools/seed-family-library.mjs'
+permissions:
+  contents: read
+concurrency:
+  group: karaoke-seed-family
+  cancel-in-progress: false
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verificar parser e conversor
+        run: node --test tests/ultrastar.test.mjs tests/seed-family-library.test.mjs
+      - name: Verificar ffprobe
+        run: command -v ffprobe || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Publicar gravações e letras autorizadas
+        env:
+          SUPABASE_URL: https://zpoxuqjmjgxlxvwdzwps.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.KARAOKE_NEW_SUPABASE_SERVICE_ROLE_KEY }}
+        run: node tools/seed-family-library.mjs
