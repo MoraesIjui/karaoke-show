@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-05T03:41:50.106Z",
+  "updatedAt": "2026-12-05T19:23:21.703Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -2502,6 +2502,17 @@
       "lastSeen": "2026-12-05"
     },
     {
+      "id": "trend:PT:669854831",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning To Look a Lot Like Christmas",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 127,
+      "peakRank": 41,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:US:255615879",
       "artist": "José Feliciano",
       "title": "Feliz Navidad",
@@ -2510,6 +2521,17 @@
       "days": 4,
       "points": 125,
       "peakRank": 64,
+      "lastSeen": "2026-12-05"
+    },
+    {
+      "id": "trend:BR:1859743919",
+      "artist": "DJ Japa NK, MC Meno K, MC Ryan SP & Mc Brinquedo",
+      "title": "Gauchinha (feat. MC LUUKY)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 6,
+      "points": 124,
+      "peakRank": 73,
       "lastSeen": "2026-12-05"
     },
     {
@@ -2667,17 +2689,6 @@
       "lastSeen": "2026-12-04"
     },
     {
-      "id": "trend:BR:1859743919",
-      "artist": "DJ Japa NK, MC Meno K, MC Ryan SP & Mc Brinquedo",
-      "title": "Gauchinha (feat. MC LUUKY)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 5,
-      "points": 110,
-      "peakRank": 73,
-      "lastSeen": "2026-12-04"
-    },
-    {
       "id": "trend:BR:6818244700",
       "artist": "Slayyyter",
       "title": "parking lot",
@@ -2742,17 +2753,6 @@
       "points": 103,
       "peakRank": 49,
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "trend:PT:669854831",
-      "artist": "Michael Bublé",
-      "title": "It's Beginning To Look a Lot Like Christmas",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 100,
-      "peakRank": 41,
-      "lastSeen": "2026-12-03"
     },
     {
       "id": "trend:BR:1787023936",
@@ -3294,6 +3294,17 @@
       "lastSeen": "2026-12-05"
     },
     {
+      "id": "trend:BR:1881794602",
+      "artist": "Henrique & Juliano",
+      "title": "Completa A Frase (Completa Aí) [Ao Vivo] [feat. Marília Mendonça]",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 3,
+      "points": 58,
+      "peakRank": 69,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:PT:255615879",
       "artist": "José Feliciano",
       "title": "Feliz Navidad",
@@ -3382,6 +3393,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:1658237095",
+      "artist": "Marília Mendonça",
+      "title": "Leão",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 50,
+      "peakRank": 74,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:BR:6834396595",
       "artist": "Maia Toakley",
       "title": "Everything On Fire",
@@ -3437,17 +3459,6 @@
       "lastSeen": "2026-12-05"
     },
     {
-      "id": "trend:BR:1881794602",
-      "artist": "Henrique & Juliano",
-      "title": "Completa A Frase (Completa Aí) [Ao Vivo] [feat. Marília Mendonça]",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 2,
-      "points": 49,
-      "peakRank": 69,
-      "lastSeen": "2026-12-01"
-    },
-    {
       "id": "trend:PT:6842594065",
       "artist": "Don Toliver",
       "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
@@ -3489,17 +3500,6 @@
       "days": 3,
       "points": 45,
       "peakRank": 72,
-      "lastSeen": "2026-12-02"
-    },
-    {
-      "id": "trend:BR:1658237095",
-      "artist": "Marília Mendonça",
-      "title": "Leão",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 45,
-      "peakRank": 74,
       "lastSeen": "2026-12-02"
     },
     {
@@ -3822,6 +3822,17 @@
       "lastSeen": "2026-12-01"
     },
     {
+      "id": "trend:BR:6841766001",
+      "artist": "Wesley Safadão",
+      "title": "Baile do W",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-05",
+      "days": 1,
+      "points": 27,
+      "peakRank": 74,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:PT:1418213269",
       "artist": "Drake",
       "title": "God's Plan",
@@ -4130,6 +4141,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:6837048175",
+      "artist": "Ferrugem",
+      "title": "Sufoco (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-04",
+      "days": 2,
+      "points": 15,
+      "peakRank": 89,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:PT:6837048179",
       "artist": "Ferrugem",
       "title": "Meu Vício É Você (Ao Vivo)",
@@ -4328,6 +4350,17 @@
       "lastSeen": "2026-12-03"
     },
     {
+      "id": "trend:PT:6842594074",
+      "artist": "Don Toliver",
+      "title": "Let's Get Back",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-05",
+      "days": 1,
+      "points": 11,
+      "peakRank": 90,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:US:6769552411",
       "artist": "SIENNA SPIRO",
       "title": "Great Expectation",
@@ -4460,6 +4493,17 @@
       "lastSeen": "2026-12-03"
     },
     {
+      "id": "trend:BR:6841766007",
+      "artist": "Wesley Safadão",
+      "title": "Na Frente do Cabaré / To Nem Aí / Cachorrão na Madrugada / Que Swing É Esse / Carro de Pla",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-05",
+      "days": 1,
+      "points": 6,
+      "peakRank": 95,
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "trend:PT:6839342666",
       "artist": "DG e Batidão Stronda, MC Livinho, Mc Lele JP & MC Jvila",
       "title": "Resenha 011 (feat. DLIMA7, Davi Motta, Iguzin, MC Davi, Mc Don Juan, Gaab, MC Dricka & MC ",
@@ -4581,15 +4625,15 @@
       "lastSeen": "2026-12-03"
     },
     {
-      "id": "trend:BR:6837048175",
-      "artist": "Ferrugem",
-      "title": "Sufoco (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-04",
+      "id": "trend:PT:6829976181",
+      "artist": "Olivia Rodrigo",
+      "title": "take me home (4 christmas)",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-05",
       "days": 1,
       "points": 3,
       "peakRank": 98,
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-05"
     },
     {
       "id": "trend:PT:1805201832",
@@ -4662,6 +4706,17 @@
       "artist": "Young Family",
       "title": "Conselho de Goats (feat. Lil Drizzy, LilMac, Okenio M, Lil Boy & Lil Fox)",
       "marketCountry": "PT",
+      "firstSeen": "2026-12-05",
+      "days": 1,
+      "points": 1,
+      "peakRank": 100,
+      "lastSeen": "2026-12-05"
+    },
+    {
+      "id": "trend:BR:6837048182",
+      "artist": "Ferrugem",
+      "title": "Você Me Vira A Cabeça (Me Tira do Sério) [Ao Vivo]",
+      "marketCountry": "BR",
       "firstSeen": "2026-12-05",
       "days": 1,
       "points": 1,
