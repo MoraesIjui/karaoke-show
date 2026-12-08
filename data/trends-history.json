@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-08T00:35:44.755Z",
+  "updatedAt": "2026-12-08T22:28:10.161Z",
   "entries": [
     {
       "id": "trend:BR:6815826572",
@@ -2612,6 +2612,17 @@
       "lastSeen": "2026-12-02"
     },
     {
+      "id": "trend:BR:6793770625",
+      "artist": "Anitta & Alceu Valença",
+      "title": "Não Me Cutuca",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 7,
+      "points": 177,
+      "peakRank": 63,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:BR:1817609507",
       "artist": "Olivia Dean",
       "title": "So Easy (To Fall In Love)",
@@ -2621,17 +2632,6 @@
       "points": 175,
       "peakRank": 65,
       "lastSeen": "2026-12-08"
-    },
-    {
-      "id": "trend:BR:6793770625",
-      "artist": "Anitta & Alceu Valença",
-      "title": "Não Me Cutuca",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 6,
-      "points": 175,
-      "peakRank": 63,
-      "lastSeen": "2026-12-05"
     },
     {
       "id": "trend:BR:6818244691",
@@ -2782,10 +2782,10 @@
       "title": "ANTES DE CRISTO",
       "marketCountry": "PT",
       "firstSeen": "2026-11-30",
-      "days": 5,
-      "points": 151,
+      "days": 6,
+      "points": 152,
       "peakRank": 55,
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "trend:US:6818209990",
@@ -2997,6 +2997,17 @@
       "lastSeen": "2026-12-08"
     },
     {
+      "id": "trend:PT:171434594",
+      "artist": "Andy Williams",
+      "title": "It's the Most Wonderful Time of the Year",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 128,
+      "peakRank": 38,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:US:1468618077",
       "artist": "Drake",
       "title": "Money In The Grave (feat. Rick Ross)",
@@ -3082,17 +3093,6 @@
       "days": 3,
       "points": 113,
       "peakRank": 57,
-      "lastSeen": "2026-12-07"
-    },
-    {
-      "id": "trend:PT:171434594",
-      "artist": "Andy Williams",
-      "title": "It's the Most Wonderful Time of the Year",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 112,
-      "peakRank": 38,
       "lastSeen": "2026-12-07"
     },
     {
@@ -3492,6 +3492,17 @@
       "lastSeen": "2026-12-08"
     },
     {
+      "id": "trend:PT:6837048178",
+      "artist": "Ferrugem",
+      "title": "Faz Uma Loucura Por Mim (Ao Vivo)",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-03",
+      "days": 5,
+      "points": 63,
+      "peakRank": 63,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:PT:1776157627",
       "artist": "Plutónio",
       "title": "Luxemburgo",
@@ -3589,17 +3600,6 @@
       "points": 57,
       "peakRank": 79,
       "lastSeen": "2026-12-04"
-    },
-    {
-      "id": "trend:PT:6837048178",
-      "artist": "Ferrugem",
-      "title": "Faz Uma Loucura Por Mim (Ao Vivo)",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-03",
-      "days": 4,
-      "points": 57,
-      "peakRank": 63,
-      "lastSeen": "2026-12-07"
     },
     {
       "id": "trend:BR:1739659142",
@@ -3908,6 +3908,17 @@
       "points": 37,
       "peakRank": 85,
       "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "trend:PT:6834158434",
+      "artist": "Don Toliver",
+      "title": "Party With The Boys",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-08",
+      "days": 1,
+      "points": 36,
+      "peakRank": 65,
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "trend:BR:1740212434",
@@ -4317,6 +4328,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:971393833",
+      "artist": "Jorge & Mateus",
+      "title": "Os Anjos Cantam",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-08",
+      "days": 1,
+      "points": 19,
+      "peakRank": 82,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:US:1537015680",
       "artist": "Kelly Clarkson & Brett Eldredge",
       "title": "Under The Mistletoe",
@@ -4350,6 +4372,17 @@
       "lastSeen": "2026-12-02"
     },
     {
+      "id": "trend:BR:1422955211",
+      "artist": "Bon Jovi",
+      "title": "Livin' On a Prayer",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-02",
+      "days": 2,
+      "points": 17,
+      "peakRank": 87,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:PT:1228739609",
       "artist": "Dua Lipa",
       "title": "New Rules",
@@ -4381,6 +4414,17 @@
       "points": 16,
       "peakRank": 85,
       "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "trend:BR:6842594054",
+      "artist": "Don Toliver",
+      "title": "$100,000,000",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-08",
+      "days": 1,
+      "points": 16,
+      "peakRank": 85,
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "trend:US:1440841382",
@@ -4458,17 +4502,6 @@
       "points": 14,
       "peakRank": 90,
       "lastSeen": "2026-12-08"
-    },
-    {
-      "id": "trend:BR:1422955211",
-      "artist": "Bon Jovi",
-      "title": "Livin' On a Prayer",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-02",
-      "days": 1,
-      "points": 14,
-      "peakRank": 87,
-      "lastSeen": "2026-12-02"
     },
     {
       "id": "trend:BR:1440818520",
@@ -4603,6 +4636,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:PT:1833592436",
+      "artist": "PEDRO SAMPAIO, Mc Gw, Mc Jhey & Mc Rodrigo do CN",
+      "title": "SEQUÊNCIA FEITICEIRA (feat. MC Nito)",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-07",
+      "days": 2,
+      "points": 10,
+      "peakRank": 95,
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "trend:PT:6833936898",
       "artist": "Kanye West",
       "title": "OUT OF MY MIND",
@@ -4634,6 +4678,17 @@
       "points": 9,
       "peakRank": 92,
       "lastSeen": "2026-11-30"
+    },
+    {
+      "id": "trend:BR:6837048190",
+      "artist": "Ferrugem",
+      "title": "A Loba (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-08",
+      "days": 1,
+      "points": 9,
+      "peakRank": 92,
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "trend:PT:1525933490",
@@ -4724,17 +4779,6 @@
       "lastSeen": "2026-12-03"
     },
     {
-      "id": "trend:PT:1833592436",
-      "artist": "PEDRO SAMPAIO, Mc Gw, Mc Jhey & Mc Rodrigo do CN",
-      "title": "SEQUÊNCIA FEITICEIRA (feat. MC Nito)",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-07",
-      "days": 1,
-      "points": 6,
-      "peakRank": 95,
-      "lastSeen": "2026-12-07"
-    },
-    {
       "id": "trend:BR:1881788531",
       "artist": "Henrique & Juliano",
       "title": "Romântico (Ao Vivo)",
@@ -4816,6 +4860,17 @@
       "artist": "Gwen Stefani",
       "title": "You Make It Feel Like Christmas (feat. Blake Shelton)",
       "marketCountry": "US",
+      "firstSeen": "2026-12-08",
+      "days": 1,
+      "points": 4,
+      "peakRank": 97,
+      "lastSeen": "2026-12-08"
+    },
+    {
+      "id": "trend:BR:6842594051",
+      "artist": "Don Toliver",
+      "title": "CENTERSTAGE",
+      "marketCountry": "BR",
       "firstSeen": "2026-12-08",
       "days": 1,
       "points": 4,
