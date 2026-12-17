@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-17T02:33:38.814Z",
+  "updatedAt": "2026-12-17T17:15:23.258Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -3294,6 +3294,17 @@
       "lastSeen": "2026-12-10"
     },
     {
+      "id": "trend:PT:1870984045",
+      "artist": "Harry Styles",
+      "title": "Coming Up Roses",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 7,
+      "points": 141,
+      "peakRank": 72,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:6818244700",
       "artist": "Slayyyter",
       "title": "parking lot",
@@ -3325,17 +3336,6 @@
       "points": 136,
       "peakRank": 79,
       "lastSeen": "2026-12-14"
-    },
-    {
-      "id": "trend:PT:1870984045",
-      "artist": "Harry Styles",
-      "title": "Coming Up Roses",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 6,
-      "points": 128,
-      "peakRank": 72,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:BR:6837048186",
@@ -3514,6 +3514,17 @@
       "lastSeen": "2026-12-17"
     },
     {
+      "id": "trend:US:6810716062",
+      "artist": "Jhené Aiko",
+      "title": "So Good (feat. Kendrick Lamar)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 7,
+      "points": 100,
+      "peakRank": 61,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:US:200300766",
       "artist": "Gene Autry",
       "title": "Frosty the Snowman (with The Cass County Boys) [78rpm Version]",
@@ -3534,17 +3545,6 @@
       "points": 98,
       "peakRank": 71,
       "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "trend:US:6810716062",
-      "artist": "Jhené Aiko",
-      "title": "So Good (feat. Kendrick Lamar)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 6,
-      "points": 98,
-      "peakRank": 61,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:BR:1892393362",
@@ -3657,6 +3657,17 @@
       "lastSeen": "2026-12-11"
     },
     {
+      "id": "trend:US:1534816500",
+      "artist": "Lil Baby",
+      "title": "Low Down",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 10,
+      "points": 86,
+      "peakRank": 76,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:6842138880",
       "artist": "Racionais MC's, Edi Rock, Luccas Carlos & Rashid",
       "title": "Ilusão (feat. Paulo Niinja)",
@@ -3666,17 +3677,6 @@
       "points": 84,
       "peakRank": 58,
       "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "trend:US:1534816500",
-      "artist": "Lil Baby",
-      "title": "Low Down",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 9,
-      "points": 83,
-      "peakRank": 76,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:BR:6844988094",
@@ -3954,6 +3954,17 @@
       "lastSeen": "2026-12-12"
     },
     {
+      "id": "trend:US:1440891494",
+      "artist": "Drake",
+      "title": "Passionfruit",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 65,
+      "peakRank": 82,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:6842138881",
       "artist": "Racionais MC's, Ice Blue, William Magalhães & Seu Jorge",
       "title": "Homem Livre (feat. DJ Cia)",
@@ -3987,6 +3998,17 @@
       "lastSeen": "2026-12-08"
     },
     {
+      "id": "trend:BR:1739659144",
+      "artist": "Billie Eilish",
+      "title": "WILDFLOWER",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 5,
+      "points": 63,
+      "peakRank": 79,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:6842138885",
       "artist": "Racionais MC's & Mano Brown",
       "title": "O Chefe II (Se Eles Dizem)",
@@ -4009,15 +4031,15 @@
       "lastSeen": "2026-12-08"
     },
     {
-      "id": "trend:US:1440891494",
-      "artist": "Drake",
-      "title": "Passionfruit",
-      "marketCountry": "US",
+      "id": "trend:PT:6804034298",
+      "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
+      "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
+      "marketCountry": "PT",
       "firstSeen": "2026-11-30",
-      "days": 4,
+      "days": 5,
       "points": 60,
-      "peakRank": 82,
-      "lastSeen": "2026-12-16"
+      "peakRank": 79,
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:PT:6845794185",
@@ -4029,17 +4051,6 @@
       "points": 60,
       "peakRank": 41,
       "lastSeen": "2026-12-14"
-    },
-    {
-      "id": "trend:PT:6804034298",
-      "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
-      "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 59,
-      "peakRank": 79,
-      "lastSeen": "2026-12-03"
     },
     {
       "id": "trend:PT:6839274004",
@@ -4073,17 +4084,6 @@
       "points": 57,
       "peakRank": 85,
       "lastSeen": "2026-12-17"
-    },
-    {
-      "id": "trend:BR:1739659144",
-      "artist": "Billie Eilish",
-      "title": "WILDFLOWER",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 4,
-      "points": 57,
-      "peakRank": 79,
-      "lastSeen": "2026-12-04"
     },
     {
       "id": "trend:BR:1818103445",
@@ -4141,6 +4141,17 @@
       "lastSeen": "2026-12-14"
     },
     {
+      "id": "trend:BR:6847869133",
+      "artist": "Olivia Rodrigo",
+      "title": "cigarette smoke (live from The Unraveled Tour)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-17",
+      "days": 1,
+      "points": 53,
+      "peakRank": 48,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:PT:6814090680",
       "artist": "Bad Bunny",
       "title": "MIA (feat. Drake)",
@@ -4183,6 +4194,17 @@
       "points": 50,
       "peakRank": 75,
       "lastSeen": "2026-12-14"
+    },
+    {
+      "id": "trend:US:1031354882",
+      "artist": "Bryson Tiller",
+      "title": "Don't",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 49,
+      "peakRank": 81,
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:BR:1193701400",
@@ -4249,17 +4271,6 @@
       "points": 44,
       "peakRank": 84,
       "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "trend:US:1031354882",
-      "artist": "Bryson Tiller",
-      "title": "Don't",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 43,
-      "peakRank": 81,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:PT:6836078886",
@@ -4416,6 +4427,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:PT:1776157301",
+      "artist": "Plutónio",
+      "title": "País das Maravilhas",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 33,
+      "peakRank": 87,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:PT:1751276596",
       "artist": "Richie Campbell, Van Zee & FRANKIEONTHEGUITAR",
       "title": "Even",
@@ -4469,17 +4491,6 @@
       "points": 32,
       "peakRank": 79,
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "trend:PT:1776157301",
-      "artist": "Plutónio",
-      "title": "País das Maravilhas",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 31,
-      "peakRank": 87,
-      "lastSeen": "2026-12-03"
     },
     {
       "id": "trend:PT:6839274005",
@@ -5065,6 +5076,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:6839351544",
+      "artist": "Ariana Grande",
+      "title": "past life (live from the eternal sunshine tour)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-16",
+      "days": 2,
+      "points": 11,
+      "peakRank": 93,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:1843595808",
       "artist": "PinkPantheress",
       "title": "Stateside (with Zara Larsson)",
@@ -5109,6 +5131,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:6846399497",
+      "artist": "DG e Batidão Stronda, Ana Castela, MC Livinho & Davi Motta",
+      "title": "Resenha dos Amigos: Verão AgroPlay (feat. DLIMA7, MC Mari, Gaab, Camila Miranda, MC Jvila,",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-17",
+      "days": 1,
+      "points": 10,
+      "peakRank": 91,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:BR:6824687575",
       "artist": "LUDMILLA, HITMAKER & Puterrier",
       "title": "Bi Festinha",
@@ -5129,17 +5162,6 @@
       "points": 8,
       "peakRank": 93,
       "lastSeen": "2026-12-12"
-    },
-    {
-      "id": "trend:BR:6839351544",
-      "artist": "Ariana Grande",
-      "title": "past life (live from the eternal sunshine tour)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-16",
-      "days": 1,
-      "points": 8,
-      "peakRank": 93,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:PT:6789752112",
@@ -5241,6 +5263,17 @@
       "lastSeen": "2026-12-04"
     },
     {
+      "id": "trend:BR:1852094125",
+      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
+      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-16",
+      "days": 2,
+      "points": 4,
+      "peakRank": 99,
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "trend:US:6837508830",
       "artist": "Travis Scott",
       "title": "Burn This Shit Down (from GTAVI: The Album)",
@@ -5272,6 +5305,17 @@
       "points": 4,
       "peakRank": 97,
       "lastSeen": "2026-12-08"
+    },
+    {
+      "id": "trend:PT:1714908987",
+      "artist": "The Weeknd",
+      "title": "Wicked Games",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-17",
+      "days": 1,
+      "points": 4,
+      "peakRank": 97,
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:PT:299701862",
@@ -5327,17 +5371,6 @@
       "points": 2,
       "peakRank": 99,
       "lastSeen": "2026-12-04"
-    },
-    {
-      "id": "trend:BR:1852094125",
-      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
-      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-16",
-      "days": 1,
-      "points": 2,
-      "peakRank": 99,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:PT:1685958846",
