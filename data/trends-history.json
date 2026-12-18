@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-18T01:33:10.065Z",
+  "updatedAt": "2026-12-18T16:50:08.854Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -1798,6 +1798,17 @@
       "lastSeen": "2026-12-18"
     },
     {
+      "id": "trend:BR:1545270163",
+      "artist": "Ariana Grande",
+      "title": "Into You",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 13,
+      "points": 578,
+      "peakRank": 37,
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "trend:BR:1440650961",
       "artist": "Justin Bieber",
       "title": "Beauty and a Beat (feat. Nicki Minaj)",
@@ -1906,17 +1917,6 @@
       "points": 534,
       "peakRank": 29,
       "lastSeen": "2026-12-18"
-    },
-    {
-      "id": "trend:BR:1545270163",
-      "artist": "Ariana Grande",
-      "title": "Into You",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 12,
-      "points": 531,
-      "peakRank": 37,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:US:1714908987",
@@ -2546,6 +2546,17 @@
       "lastSeen": "2026-12-18"
     },
     {
+      "id": "trend:BR:6781402699",
+      "artist": "Gusttavo Lima",
+      "title": "Bala Alojada (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 12,
+      "points": 329,
+      "peakRank": 43,
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "trend:US:1452949489",
       "artist": "Jackson 5",
       "title": "Santa Claus Is Coming To Town",
@@ -2588,17 +2599,6 @@
       "points": 322,
       "peakRank": 47,
       "lastSeen": "2026-12-18"
-    },
-    {
-      "id": "trend:BR:6781402699",
-      "artist": "Gusttavo Lima",
-      "title": "Bala Alojada (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 319,
-      "peakRank": 43,
-      "lastSeen": "2026-12-12"
     },
     {
       "id": "trend:BR:6818244697",
@@ -3932,6 +3932,17 @@
       "lastSeen": "2026-12-12"
     },
     {
+      "id": "trend:BR:1739659144",
+      "artist": "Billie Eilish",
+      "title": "WILDFLOWER",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 6,
+      "points": 70,
+      "peakRank": 79,
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "trend:BR:6818244701",
       "artist": "Slayyyter",
       "title": "perfect woman",
@@ -4053,17 +4064,6 @@
       "lastSeen": "2026-12-08"
     },
     {
-      "id": "trend:BR:1739659144",
-      "artist": "Billie Eilish",
-      "title": "WILDFLOWER",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 5,
-      "points": 63,
-      "peakRank": 79,
-      "lastSeen": "2026-12-17"
-    },
-    {
       "id": "trend:BR:6793667889",
       "artist": "Jão",
       "title": "Aurora",
@@ -4086,6 +4086,28 @@
       "lastSeen": "2026-12-08"
     },
     {
+      "id": "trend:PT:6814090680",
+      "artist": "Bad Bunny",
+      "title": "MIA (feat. Drake)",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 6,
+      "points": 60,
+      "peakRank": 86,
+      "lastSeen": "2026-12-18"
+    },
+    {
+      "id": "trend:PT:1358462132",
+      "artist": "Bobby Helms",
+      "title": "Jingle Bell Rock",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-02",
+      "days": 4,
+      "points": 60,
+      "peakRank": 69,
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "trend:PT:6845794185",
       "artist": "Justice",
       "title": "My Only Vice (feat. The Weeknd)",
@@ -4106,6 +4128,17 @@
       "points": 59,
       "peakRank": 71,
       "lastSeen": "2026-12-05"
+    },
+    {
+      "id": "trend:PT:1831874211",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-18",
+      "days": 1,
+      "points": 59,
+      "peakRank": 42,
+      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:PT:6780575558",
@@ -4150,28 +4183,6 @@
       "points": 55,
       "peakRank": 66,
       "lastSeen": "2026-12-18"
-    },
-    {
-      "id": "trend:PT:1358462132",
-      "artist": "Bobby Helms",
-      "title": "Jingle Bell Rock",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-02",
-      "days": 3,
-      "points": 53,
-      "peakRank": 69,
-      "lastSeen": "2026-12-14"
-    },
-    {
-      "id": "trend:PT:6814090680",
-      "artist": "Bad Bunny",
-      "title": "MIA (feat. Drake)",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 5,
-      "points": 52,
-      "peakRank": 86,
-      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:PT:572179987",
@@ -4625,6 +4636,17 @@
       "lastSeen": "2026-12-01"
     },
     {
+      "id": "trend:PT:1487317758",
+      "artist": "Plutónio",
+      "title": "Somos Iguais",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 3,
+      "points": 27,
+      "peakRank": 87,
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "trend:BR:407979472",
       "artist": "Charlie Brown Jr.",
       "title": "Só Os Loucos Sabem",
@@ -4733,17 +4755,6 @@
       "points": 22,
       "peakRank": 84,
       "lastSeen": "2026-12-07"
-    },
-    {
-      "id": "trend:PT:1487317758",
-      "artist": "Plutónio",
-      "title": "Somos Iguais",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 2,
-      "points": 22,
-      "peakRank": 87,
-      "lastSeen": "2026-12-01"
     },
     {
       "id": "trend:PT:6836079374",
@@ -4876,6 +4887,17 @@
       "points": 16,
       "peakRank": 95,
       "lastSeen": "2026-12-16"
+    },
+    {
+      "id": "trend:BR:1852094125",
+      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
+      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-16",
+      "days": 3,
+      "points": 16,
+      "peakRank": 89,
+      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:PT:1228739609",
@@ -5274,17 +5296,6 @@
       "lastSeen": "2026-12-18"
     },
     {
-      "id": "trend:BR:1852094125",
-      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
-      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-16",
-      "days": 2,
-      "points": 4,
-      "peakRank": 99,
-      "lastSeen": "2026-12-17"
-    },
-    {
       "id": "trend:US:6837508830",
       "artist": "Travis Scott",
       "title": "Burn This Shit Down (from GTAVI: The Album)",
@@ -5327,6 +5338,17 @@
       "points": 4,
       "peakRank": 97,
       "lastSeen": "2026-12-17"
+    },
+    {
+      "id": "trend:BR:574050602",
+      "artist": "AC/DC",
+      "title": "Back In Black",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-18",
+      "days": 1,
+      "points": 4,
+      "peakRank": 97,
+      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:PT:299701862",
