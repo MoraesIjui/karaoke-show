@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-19T01:25:08.452Z",
+  "updatedAt": "2026-12-19T15:57:11.918Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -2793,10 +2793,10 @@
       "title": "Minha Herança",
       "marketCountry": "BR",
       "firstSeen": "2026-11-30",
-      "days": 9,
-      "points": 271,
+      "days": 10,
+      "points": 273,
       "peakRank": 45,
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:US:1586039529",
@@ -3162,6 +3162,17 @@
       "lastSeen": "2026-12-19"
     },
     {
+      "id": "trend:US:1239976610",
+      "artist": "SZA",
+      "title": "Broken Clocks",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 12,
+      "points": 180,
+      "peakRank": 60,
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "trend:US:6819802968",
       "artist": "Justice, Tame Impala, SZA & King Gizzard & The Lizard Wizard",
       "title": "Flower In A Hurricane [From GTAVI: Original Score]",
@@ -3182,17 +3193,6 @@
       "points": 178,
       "peakRank": 56,
       "lastSeen": "2026-12-11"
-    },
-    {
-      "id": "trend:US:1239976610",
-      "artist": "SZA",
-      "title": "Broken Clocks",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 176,
-      "peakRank": 60,
-      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:PT:6766616374",
@@ -3591,6 +3591,17 @@
       "lastSeen": "2026-12-07"
     },
     {
+      "id": "trend:PT:1542103620",
+      "artist": "Bad Bunny & JHAYCO",
+      "title": "DÁKITI",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 10,
+      "points": 109,
+      "peakRank": 81,
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "trend:BR:1893225300",
       "artist": "Anitta & Marina Sena",
       "title": "Mandinga",
@@ -3723,17 +3734,6 @@
       "lastSeen": "2026-12-17"
     },
     {
-      "id": "trend:PT:1542103620",
-      "artist": "Bad Bunny & JHAYCO",
-      "title": "DÁKITI",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 9,
-      "points": 96,
-      "peakRank": 81,
-      "lastSeen": "2026-12-16"
-    },
-    {
       "id": "trend:US:1617171238",
       "artist": "YoungBoy Never Broke Again",
       "title": "Vette Motors",
@@ -3742,6 +3742,17 @@
       "days": 12,
       "points": 95,
       "peakRank": 74,
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "trend:US:1534816500",
+      "artist": "Lil Baby",
+      "title": "Low Down",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 11,
+      "points": 95,
+      "peakRank": 76,
       "lastSeen": "2026-12-19"
     },
     {
@@ -3820,17 +3831,6 @@
       "points": 87,
       "peakRank": 14,
       "lastSeen": "2026-12-19"
-    },
-    {
-      "id": "trend:US:1534816500",
-      "artist": "Lil Baby",
-      "title": "Low Down",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 10,
-      "points": 86,
-      "peakRank": 76,
-      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:US:1440953981",
@@ -4240,6 +4240,17 @@
       "lastSeen": "2026-12-19"
     },
     {
+      "id": "trend:BR:1882058482",
+      "artist": "Henrique & Juliano",
+      "title": "Online (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 55,
+      "peakRank": 75,
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "trend:PT:6842594073",
       "artist": "Don Toliver",
       "title": "Company Pt. 4 (feat. USHER)",
@@ -4405,17 +4416,6 @@
       "lastSeen": "2026-12-07"
     },
     {
-      "id": "trend:BR:1882058482",
-      "artist": "Henrique & Juliano",
-      "title": "Online (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 40,
-      "peakRank": 75,
-      "lastSeen": "2026-12-07"
-    },
-    {
       "id": "trend:BR:6823799189",
       "artist": "Felipe e Rodrigo",
       "title": "Eu Me Rendo (Ao Vivo)",
@@ -4458,6 +4458,17 @@
       "points": 38,
       "peakRank": 63,
       "lastSeen": "2026-12-05"
+    },
+    {
+      "id": "trend:BR:6782207878",
+      "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
+      "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 4,
+      "points": 37,
+      "peakRank": 90,
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:US:1737150439",
@@ -4592,6 +4603,17 @@
       "lastSeen": "2026-12-18"
     },
     {
+      "id": "trend:PT:6773804020",
+      "artist": "Mizzy Miles",
+      "title": "ON EST LÀ (feat. Wet Bed Gang)",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 3,
+      "points": 31,
+      "peakRank": 85,
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "trend:PT:6839274005",
       "artist": "Young Family",
       "title": "Kilimanjaro (feat. Fábio Freitas, Lil Boy, Deivly, Lil Fox, Lil Drizzy, LilMac & A'Aires)",
@@ -4636,26 +4658,15 @@
       "lastSeen": "2026-12-19"
     },
     {
-      "id": "trend:BR:6782207878",
-      "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
-      "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+      "id": "trend:BR:1879644144",
+      "artist": "Gusttavo Lima",
+      "title": "Transa Pendente",
       "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
+      "firstSeen": "2026-12-06",
       "days": 3,
       "points": 30,
-      "peakRank": 90,
-      "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "trend:PT:6773804020",
-      "artist": "Mizzy Miles",
-      "title": "ON EST LÀ (feat. Wet Bed Gang)",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 2,
-      "points": 28,
-      "peakRank": 85,
-      "lastSeen": "2026-12-01"
+      "peakRank": 88,
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:BR:407979472",
@@ -4689,6 +4700,17 @@
       "points": 26,
       "peakRank": 86,
       "lastSeen": "2026-12-07"
+    },
+    {
+      "id": "trend:BR:1549774621",
+      "artist": "Turma do Pagode",
+      "title": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (feat. Grupo Menos É Mais) [Ao Vivo]",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-06",
+      "days": 3,
+      "points": 25,
+      "peakRank": 83,
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:PT:923608498",
@@ -4790,17 +4812,6 @@
       "lastSeen": "2026-12-01"
     },
     {
-      "id": "trend:BR:1549774621",
-      "artist": "Turma do Pagode",
-      "title": "Bebe e Vem Me Procurar / Quem Ama Sente Saudade (feat. Grupo Menos É Mais) [Ao Vivo]",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-06",
-      "days": 2,
-      "points": 22,
-      "peakRank": 83,
-      "lastSeen": "2026-12-07"
-    },
-    {
       "id": "trend:BR:1881794313",
       "artist": "Henrique & Juliano",
       "title": "Cidade Vizinha (Ao Vivo)",
@@ -4845,17 +4856,6 @@
       "lastSeen": "2026-12-07"
     },
     {
-      "id": "trend:BR:1879644144",
-      "artist": "Gusttavo Lima",
-      "title": "Transa Pendente",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-06",
-      "days": 2,
-      "points": 20,
-      "peakRank": 88,
-      "lastSeen": "2026-12-07"
-    },
-    {
       "id": "trend:BR:1852094125",
       "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
       "title": "SEQUÊNCIA C**T (feat. Clementaum)",
@@ -4876,6 +4876,17 @@
       "points": 19,
       "peakRank": 87,
       "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "trend:PT:663097965",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know?",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-01",
+      "days": 3,
+      "points": 18,
+      "peakRank": 94,
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:PT:6837048182",
@@ -4911,6 +4922,28 @@
       "lastSeen": "2026-12-18"
     },
     {
+      "id": "trend:PT:1228739609",
+      "artist": "Dua Lipa",
+      "title": "New Rules",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 3,
+      "points": 17,
+      "peakRank": 88,
+      "lastSeen": "2026-12-19"
+    },
+    {
+      "id": "trend:PT:6789752112",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 3,
+      "points": 17,
+      "peakRank": 91,
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "trend:PT:6780575564",
       "artist": "Isak, Zigarro & Armando Teles",
       "title": "Sergio Tacchini",
@@ -4920,17 +4953,6 @@
       "points": 16,
       "peakRank": 95,
       "lastSeen": "2026-12-16"
-    },
-    {
-      "id": "trend:PT:1228739609",
-      "artist": "Dua Lipa",
-      "title": "New Rules",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 2,
-      "points": 16,
-      "peakRank": 88,
-      "lastSeen": "2026-12-01"
     },
     {
       "id": "trend:PT:6837048175",
@@ -5041,17 +5063,6 @@
       "points": 13,
       "peakRank": 89,
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "trend:PT:663097965",
-      "artist": "Arctic Monkeys",
-      "title": "Do I Wanna Know?",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-01",
-      "days": 2,
-      "points": 13,
-      "peakRank": 94,
-      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:PT:6812477290",
@@ -5239,17 +5250,6 @@
       "points": 8,
       "peakRank": 93,
       "lastSeen": "2026-12-12"
-    },
-    {
-      "id": "trend:PT:6789752112",
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 2,
-      "points": 7,
-      "peakRank": 95,
-      "lastSeen": "2026-12-16"
     },
     {
       "id": "trend:BR:1889992117",
@@ -5514,6 +5514,17 @@
       "points": 1,
       "peakRank": 100,
       "lastSeen": "2026-12-16"
+    },
+    {
+      "id": "trend:US:6848496871",
+      "artist": "Jeezy",
+      "title": "Pledge Allegiance",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-19",
+      "days": 1,
+      "points": 1,
+      "peakRank": 100,
+      "lastSeen": "2026-12-19"
     }
   ]
 }
