@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-20T01:07:36.318Z",
+  "updatedAt": "2026-12-20T16:13:51.657Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -874,6 +874,17 @@
       "lastSeen": "2026-12-20"
     },
     {
+      "id": "trend:US:669854831",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning To Look a Lot Like Christmas",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 14,
+      "points": 1101,
+      "peakRank": 13,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:PT:6835719611",
       "artist": "PEDRO SAMPAIO, Mc Iguinho Ct, Gordinho Bolado & MC Marsha",
       "title": "BATE COXA",
@@ -1015,17 +1026,6 @@
       "points": 1019,
       "peakRank": 23,
       "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:US:669854831",
-      "artist": "Michael Bublé",
-      "title": "It's Beginning To Look a Lot Like Christmas",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 13,
-      "points": 1013,
-      "peakRank": 14,
-      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:US:1444213351",
@@ -1765,6 +1765,17 @@
       "lastSeen": "2026-12-20"
     },
     {
+      "id": "trend:PT:669854831",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning To Look a Lot Like Christmas",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 14,
+      "points": 660,
+      "peakRank": 29,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:BR:1545270163",
       "artist": "Ariana Grande",
       "title": "Into You",
@@ -1994,17 +2005,6 @@
       "points": 592,
       "peakRank": 49,
       "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:PT:669854831",
-      "artist": "Michael Bublé",
-      "title": "It's Beginning To Look a Lot Like Christmas",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 13,
-      "points": 589,
-      "peakRank": 29,
-      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:BR:1817609507",
@@ -3393,6 +3393,17 @@
       "lastSeen": "2026-12-08"
     },
     {
+      "id": "trend:PT:1870984045",
+      "artist": "Harry Styles",
+      "title": "Coming Up Roses",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 9,
+      "points": 150,
+      "peakRank": 72,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:PT:6842594070",
       "artist": "Don Toliver",
       "title": "2 MUCH $ (feat. THE-DREAM)",
@@ -3435,17 +3446,6 @@
       "points": 145,
       "peakRank": 46,
       "lastSeen": "2026-12-08"
-    },
-    {
-      "id": "trend:PT:1870984045",
-      "artist": "Harry Styles",
-      "title": "Coming Up Roses",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 8,
-      "points": 143,
-      "peakRank": 72,
-      "lastSeen": "2026-12-18"
     },
     {
       "id": "trend:BR:6802495727",
@@ -3558,6 +3558,17 @@
       "lastSeen": "2026-12-19"
     },
     {
+      "id": "trend:US:1796270267",
+      "artist": "SZA",
+      "title": "30 For 30 (with Kendrick Lamar)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 12,
+      "points": 127,
+      "peakRank": 65,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:PT:1444319982",
       "artist": "Ariana Grande",
       "title": "Santa Tell Me",
@@ -3600,17 +3611,6 @@
       "points": 123,
       "peakRank": 40,
       "lastSeen": "2026-12-06"
-    },
-    {
-      "id": "trend:US:1796270267",
-      "artist": "SZA",
-      "title": "30 For 30 (with Kendrick Lamar)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 122,
-      "peakRank": 65,
-      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:PT:1358462132",
@@ -3712,6 +3712,17 @@
       "lastSeen": "2026-12-20"
     },
     {
+      "id": "trend:BR:1817499251",
+      "artist": "Zara Larsson",
+      "title": "Midnight Sun",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 10,
+      "points": 108,
+      "peakRank": 77,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:BR:1893225300",
       "artist": "Anitta & Marina Sena",
       "title": "Mandinga",
@@ -3767,15 +3778,15 @@
       "lastSeen": "2026-12-11"
     },
     {
-      "id": "trend:BR:1817499251",
-      "artist": "Zara Larsson",
-      "title": "Midnight Sun",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 9,
-      "points": 103,
-      "peakRank": 77,
-      "lastSeen": "2026-12-19"
+      "id": "trend:US:6810716062",
+      "artist": "Jhené Aiko",
+      "title": "So Good (feat. Kendrick Lamar)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 8,
+      "points": 104,
+      "peakRank": 61,
+      "lastSeen": "2026-12-20"
     },
     {
       "id": "trend:PT:6842801734",
@@ -3787,17 +3798,6 @@
       "points": 101,
       "peakRank": 69,
       "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:US:6810716062",
-      "artist": "Jhené Aiko",
-      "title": "So Good (feat. Kendrick Lamar)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 7,
-      "points": 100,
-      "peakRank": 61,
-      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:BR:1892393362",
@@ -3833,6 +3833,17 @@
       "lastSeen": "2026-12-02"
     },
     {
+      "id": "trend:US:1534816500",
+      "artist": "Lil Baby",
+      "title": "Low Down",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 12,
+      "points": 97,
+      "peakRank": 76,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:BR:6842138878",
       "artist": "Racionais MC's, Mano Brown, Rafael Fish & DJ Cia",
       "title": "terradeninguem.com",
@@ -3866,17 +3877,6 @@
       "lastSeen": "2026-12-20"
     },
     {
-      "id": "trend:US:1534816500",
-      "artist": "Lil Baby",
-      "title": "Low Down",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 95,
-      "peakRank": 76,
-      "lastSeen": "2026-12-19"
-    },
-    {
       "id": "trend:PT:6804034298",
       "artist": "MC Jvila, Kayblack, Veigh & Vulgo FK",
       "title": "Puxa o Lança (feat. Honaiser, Nagalli, Stick & Toledo)",
@@ -3885,6 +3885,17 @@
       "days": 8,
       "points": 89,
       "peakRank": 79,
+      "lastSeen": "2026-12-20"
+    },
+    {
+      "id": "trend:US:6834597356",
+      "artist": "YFN Lucci, Belly Gang Kushington & Breskii",
+      "title": "LUV DAT.",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 89,
+      "peakRank": 56,
       "lastSeen": "2026-12-20"
     },
     {
@@ -3963,17 +3974,6 @@
       "points": 79,
       "peakRank": 74,
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "trend:US:6834597356",
-      "artist": "YFN Lucci, Belly Gang Kushington & Breskii",
-      "title": "LUV DAT.",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 79,
-      "peakRank": 56,
-      "lastSeen": "2026-12-06"
     },
     {
       "id": "trend:PT:6814090680",
@@ -4399,10 +4399,10 @@
       "title": "Áudio (Ao Vivo em Brasília)",
       "marketCountry": "BR",
       "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 45,
+      "days": 4,
+      "points": 46,
       "peakRank": 72,
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-20"
     },
     {
       "id": "trend:US:1802103975",
@@ -4425,6 +4425,17 @@
       "points": 44,
       "peakRank": 84,
       "lastSeen": "2026-12-03"
+    },
+    {
+      "id": "trend:BR:6782207878",
+      "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
+      "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 5,
+      "points": 43,
+      "peakRank": 90,
+      "lastSeen": "2026-12-20"
     },
     {
       "id": "trend:PT:6836078886",
@@ -4524,17 +4535,6 @@
       "points": 38,
       "peakRank": 63,
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "trend:BR:6782207878",
-      "artist": "Mc Jacaré, MC Ryan SP & Mc IG",
-      "title": "Pau Pra Toda Obra (feat. Mc Lele JP)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 4,
-      "points": 37,
-      "peakRank": 90,
-      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:US:1737150439",
@@ -4724,6 +4724,17 @@
       "lastSeen": "2026-12-19"
     },
     {
+      "id": "trend:BR:1350041630",
+      "artist": "Jorge & Mateus",
+      "title": "Propaganda (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 30,
+      "peakRank": 84,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:BR:407979472",
       "artist": "Charlie Brown Jr.",
       "title": "Só Os Loucos Sabem",
@@ -4743,6 +4754,17 @@
       "days": 2,
       "points": 29,
       "peakRank": 78,
+      "lastSeen": "2026-12-20"
+    },
+    {
+      "id": "trend:US:6848881455",
+      "artist": "YoungBoy Never Broke Again",
+      "title": "Exit",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-20",
+      "days": 1,
+      "points": 28,
+      "peakRank": 73,
       "lastSeen": "2026-12-20"
     },
     {
@@ -4766,6 +4788,17 @@
       "points": 26,
       "peakRank": 86,
       "lastSeen": "2026-12-07"
+    },
+    {
+      "id": "trend:BR:1077864159",
+      "artist": "Jorge & Mateus",
+      "title": "Pra Sempre Com Você (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 2,
+      "points": 26,
+      "peakRank": 77,
+      "lastSeen": "2026-12-20"
     },
     {
       "id": "trend:BR:1422955211",
@@ -4812,17 +4845,6 @@
       "lastSeen": "2026-12-12"
     },
     {
-      "id": "trend:BR:1077864159",
-      "artist": "Jorge & Mateus",
-      "title": "Pra Sempre Com Você (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 1,
-      "points": 24,
-      "peakRank": 77,
-      "lastSeen": "2026-11-30"
-    },
-    {
       "id": "trend:BR:1879644142",
       "artist": "Gusttavo Lima",
       "title": "Assunto Que Dói",
@@ -4843,17 +4865,6 @@
       "points": 22,
       "peakRank": 89,
       "lastSeen": "2026-12-06"
-    },
-    {
-      "id": "trend:BR:1350041630",
-      "artist": "Jorge & Mateus",
-      "title": "Propaganda (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 3,
-      "points": 22,
-      "peakRank": 84,
-      "lastSeen": "2026-12-07"
     },
     {
       "id": "trend:PT:6836079374",
@@ -5472,6 +5483,17 @@
       "lastSeen": "2026-12-03"
     },
     {
+      "id": "trend:US:1425235224",
+      "artist": "Bing Crosby & The Andrews Sisters",
+      "title": "Mele Kalikimaka (Merry Christmas)",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-20",
+      "days": 1,
+      "points": 3,
+      "peakRank": 98,
+      "lastSeen": "2026-12-20"
+    },
+    {
       "id": "trend:PT:1805201832",
       "artist": "Vizinhos",
       "title": "Pôr do Sol",
@@ -5509,6 +5531,17 @@
       "artist": "Judy Garland",
       "title": "Have Yourself A Merry Little Christmas",
       "marketCountry": "US",
+      "firstSeen": "2026-12-20",
+      "days": 1,
+      "points": 2,
+      "peakRank": 99,
+      "lastSeen": "2026-12-20"
+    },
+    {
+      "id": "trend:PT:6838484084",
+      "artist": "SIENNA SPIRO",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "marketCountry": "PT",
       "firstSeen": "2026-12-20",
       "days": 1,
       "points": 2,
