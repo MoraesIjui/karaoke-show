@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-22T03:23:08.363Z",
+  "updatedAt": "2026-12-22T18:01:54.148Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -1633,6 +1633,17 @@
       "lastSeen": "2026-12-22"
     },
     {
+      "id": "trend:BR:6829089538",
+      "artist": "TOKIODK & Pietro Zucaratto",
+      "title": "DESFILE BÉLICO",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 17,
+      "points": 798,
+      "peakRank": 18,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:US:1869436845",
       "artist": "Ella Langley",
       "title": "Be Her",
@@ -1664,17 +1675,6 @@
       "points": 789,
       "peakRank": 29,
       "lastSeen": "2026-12-22"
-    },
-    {
-      "id": "trend:BR:6829089538",
-      "artist": "TOKIODK & Pietro Zucaratto",
-      "title": "DESFILE BÉLICO",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 16,
-      "points": 788,
-      "peakRank": 18,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:PT:1833328840",
@@ -2430,10 +2430,10 @@
       "title": "hate that i made you love me",
       "marketCountry": "PT",
       "firstSeen": "2026-11-30",
-      "days": 17,
-      "points": 461,
+      "days": 18,
+      "points": 464,
       "peakRank": 47,
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "trend:BR:6837048182",
@@ -2953,6 +2953,28 @@
       "lastSeen": "2026-12-22"
     },
     {
+      "id": "trend:BR:1889992113",
+      "artist": "Olivia Rodrigo",
+      "title": "drop dead",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 13,
+      "points": 274,
+      "peakRank": 52,
+      "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "trend:US:1468618077",
+      "artist": "Drake",
+      "title": "Money In The Grave (feat. Rick Ross)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 17,
+      "points": 269,
+      "peakRank": 63,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:BR:1868862384",
       "artist": "BTS",
       "title": "SWIM",
@@ -2962,28 +2984,6 @@
       "points": 269,
       "peakRank": 61,
       "lastSeen": "2026-12-19"
-    },
-    {
-      "id": "trend:BR:1889992113",
-      "artist": "Olivia Rodrigo",
-      "title": "drop dead",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 12,
-      "points": 268,
-      "peakRank": 52,
-      "lastSeen": "2026-12-19"
-    },
-    {
-      "id": "trend:US:1468618077",
-      "artist": "Drake",
-      "title": "Money In The Grave (feat. Rick Ross)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 16,
-      "points": 264,
-      "peakRank": 63,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:PT:6794168373",
@@ -3321,10 +3321,10 @@
       "title": "Broken Clocks",
       "marketCountry": "US",
       "firstSeen": "2026-11-30",
-      "days": 13,
-      "points": 181,
+      "days": 14,
+      "points": 189,
       "peakRank": 60,
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "trend:US:6819802968",
@@ -3657,6 +3657,17 @@
       "lastSeen": "2026-12-22"
     },
     {
+      "id": "trend:US:1796270267",
+      "artist": "SZA",
+      "title": "30 For 30 (with Kendrick Lamar)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 14,
+      "points": 134,
+      "peakRank": 65,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:6847869133",
       "artist": "Olivia Rodrigo",
       "title": "cigarette smoke (live from The Unraveled Tour)",
@@ -3666,17 +3677,6 @@
       "points": 131,
       "peakRank": 61,
       "lastSeen": "2026-12-22"
-    },
-    {
-      "id": "trend:US:1796270267",
-      "artist": "SZA",
-      "title": "30 For 30 (with Kendrick Lamar)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 13,
-      "points": 130,
-      "peakRank": 65,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:BR:6837048012",
@@ -3844,6 +3844,17 @@
       "lastSeen": "2026-12-22"
     },
     {
+      "id": "trend:US:1617171238",
+      "artist": "YoungBoy Never Broke Again",
+      "title": "Vette Motors",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 15,
+      "points": 110,
+      "peakRank": 74,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:BR:1879644144",
       "artist": "Gusttavo Lima",
       "title": "Transa Pendente",
@@ -3919,17 +3930,6 @@
       "points": 102,
       "peakRank": 60,
       "lastSeen": "2026-12-22"
-    },
-    {
-      "id": "trend:US:1617171238",
-      "artist": "YoungBoy Never Broke Again",
-      "title": "Vette Motors",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 14,
-      "points": 101,
-      "peakRank": 74,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:PT:6842560940",
@@ -4141,6 +4141,17 @@
       "lastSeen": "2026-12-02"
     },
     {
+      "id": "trend:PT:1418213269",
+      "artist": "Drake",
+      "title": "God's Plan",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 10,
+      "points": 76,
+      "peakRank": 85,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:1776157627",
       "artist": "Plutónio",
       "title": "Luxemburgo",
@@ -4172,17 +4183,6 @@
       "points": 73,
       "peakRank": 75,
       "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "trend:PT:1418213269",
-      "artist": "Drake",
-      "title": "God's Plan",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 9,
-      "points": 71,
-      "peakRank": 85,
-      "lastSeen": "2026-12-20"
     },
     {
       "id": "trend:PT:6818312381",
@@ -4449,6 +4449,17 @@
       "lastSeen": "2026-12-10"
     },
     {
+      "id": "trend:US:1031354882",
+      "artist": "Bryson Tiller",
+      "title": "Don't",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 6,
+      "points": 55,
+      "peakRank": 81,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:6842594073",
       "artist": "Don Toliver",
       "title": "Company Pt. 4 (feat. USHER)",
@@ -4526,6 +4537,17 @@
       "lastSeen": "2026-12-14"
     },
     {
+      "id": "trend:BR:1740212434",
+      "artist": "Sabrina Carpenter",
+      "title": "Espresso",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-01",
+      "days": 10,
+      "points": 49,
+      "peakRank": 89,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:6771062236",
       "artist": "Chico da Tina",
       "title": "VÍCIOS",
@@ -4537,17 +4559,6 @@
       "lastSeen": "2026-12-21"
     },
     {
-      "id": "trend:US:1031354882",
-      "artist": "Bryson Tiller",
-      "title": "Don't",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 5,
-      "points": 49,
-      "peakRank": 81,
-      "lastSeen": "2026-12-17"
-    },
-    {
       "id": "trend:BR:1193701400",
       "artist": "Ed Sheeran",
       "title": "Perfect",
@@ -4557,17 +4568,6 @@
       "points": 49,
       "peakRank": 85,
       "lastSeen": "2026-12-10"
-    },
-    {
-      "id": "trend:BR:1740212434",
-      "artist": "Sabrina Carpenter",
-      "title": "Espresso",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-01",
-      "days": 9,
-      "points": 48,
-      "peakRank": 89,
-      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:US:1569712108",
@@ -4724,6 +4724,17 @@
       "lastSeen": "2026-12-05"
     },
     {
+      "id": "trend:PT:1487317758",
+      "artist": "Plutónio",
+      "title": "Somos Iguais",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 37,
+      "peakRank": 87,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:US:1737150439",
       "artist": "Future, Metro Boomin & Kendrick Lamar",
       "title": "Like That",
@@ -4812,6 +4823,17 @@
       "lastSeen": "2026-12-17"
     },
     {
+      "id": "trend:BR:1852094125",
+      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
+      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-16",
+      "days": 6,
+      "points": 32,
+      "peakRank": 89,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:6793636948",
       "artist": "Slayyyter",
       "title": "brand new chanel$",
@@ -4889,17 +4911,6 @@
       "lastSeen": "2026-12-05"
     },
     {
-      "id": "trend:PT:1487317758",
-      "artist": "Plutónio",
-      "title": "Somos Iguais",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 30,
-      "peakRank": 87,
-      "lastSeen": "2026-12-19"
-    },
-    {
       "id": "trend:US:919420123",
       "artist": "Perry Como",
       "title": "(There's No Place Like) Home for the Holidays (1954 Version)",
@@ -4955,15 +4966,15 @@
       "lastSeen": "2026-12-20"
     },
     {
-      "id": "trend:BR:1852094125",
-      "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
-      "title": "SEQUÊNCIA C**T (feat. Clementaum)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-16",
+      "id": "trend:PT:6789752112",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
       "days": 5,
       "points": 24,
-      "peakRank": 89,
-      "lastSeen": "2026-12-20"
+      "peakRank": 91,
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "trend:PT:6771070768",
@@ -4997,6 +5008,17 @@
       "points": 24,
       "peakRank": 87,
       "lastSeen": "2026-12-12"
+    },
+    {
+      "id": "trend:BR:6838484084",
+      "artist": "SIENNA SPIRO",
+      "title": "The End Of The World (From “Avengers: Doomsday”)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-22",
+      "days": 1,
+      "points": 23,
+      "peakRank": 78,
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "trend:US:1570323056",
@@ -5074,17 +5096,6 @@
       "points": 19,
       "peakRank": 87,
       "lastSeen": "2026-12-04"
-    },
-    {
-      "id": "trend:PT:6789752112",
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 18,
-      "peakRank": 91,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:PT:6837048182",
@@ -5296,6 +5307,17 @@
       "lastSeen": "2026-12-14"
     },
     {
+      "id": "trend:BR:663097965",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know?",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-22",
+      "days": 1,
+      "points": 13,
+      "peakRank": 88,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:267537169",
       "artist": "The Goo Goo Dolls",
       "title": "Iris",
@@ -5450,6 +5472,17 @@
       "lastSeen": "2026-11-30"
     },
     {
+      "id": "trend:PT:1714908987",
+      "artist": "The Weeknd",
+      "title": "Wicked Games",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-17",
+      "days": 2,
+      "points": 8,
+      "peakRank": 97,
+      "lastSeen": "2026-12-22"
+    },
+    {
       "id": "trend:PT:576670459",
       "artist": "Bruno Mars",
       "title": "Just the Way You Are",
@@ -5580,17 +5613,6 @@
       "points": 4,
       "peakRank": 97,
       "lastSeen": "2026-12-08"
-    },
-    {
-      "id": "trend:PT:1714908987",
-      "artist": "The Weeknd",
-      "title": "Wicked Games",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-17",
-      "days": 1,
-      "points": 4,
-      "peakRank": 97,
-      "lastSeen": "2026-12-17"
     },
     {
       "id": "trend:PT:299701862",
