@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-23T02:35:45.258Z",
+  "updatedAt": "2026-12-23T17:57:59.271Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -2991,10 +2991,10 @@
       "title": "drop dead",
       "marketCountry": "BR",
       "firstSeen": "2026-12-01",
-      "days": 13,
-      "points": 274,
+      "days": 14,
+      "points": 277,
       "peakRank": 52,
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:US:1468618077",
@@ -3002,10 +3002,10 @@
       "title": "Money In The Grave (feat. Rick Ross)",
       "marketCountry": "US",
       "firstSeen": "2026-11-30",
-      "days": 17,
-      "points": 269,
+      "days": 18,
+      "points": 272,
       "peakRank": 63,
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:BR:1868862384",
@@ -3027,6 +3027,17 @@
       "days": 9,
       "points": 267,
       "peakRank": 48,
+      "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:PT:1831874211",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-18",
+      "days": 4,
+      "points": 267,
+      "peakRank": 27,
       "lastSeen": "2026-12-23"
     },
     {
@@ -3060,6 +3071,17 @@
       "days": 9,
       "points": 263,
       "peakRank": 47,
+      "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:US:1831874211",
+      "artist": "Michael Bublé",
+      "title": "It's Beginning to Look a Lot like Christmas",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-19",
+      "days": 3,
+      "points": 263,
+      "peakRank": 12,
       "lastSeen": "2026-12-23"
     },
     {
@@ -3305,6 +3327,17 @@
       "lastSeen": "2026-12-19"
     },
     {
+      "id": "trend:US:1239976610",
+      "artist": "SZA",
+      "title": "Broken Clocks",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 15,
+      "points": 198,
+      "peakRank": 60,
+      "lastSeen": "2026-12-23"
+    },
+    {
       "id": "trend:BR:6793770627",
       "artist": "Anitta & Mart'nália",
       "title": "Feitiço",
@@ -3338,26 +3371,15 @@
       "lastSeen": "2026-12-04"
     },
     {
-      "id": "trend:PT:1831874211",
-      "artist": "Michael Bublé",
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-18",
-      "days": 3,
-      "points": 195,
-      "peakRank": 27,
-      "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:US:1239976610",
-      "artist": "SZA",
-      "title": "Broken Clocks",
-      "marketCountry": "US",
+      "id": "trend:BR:6802495727",
+      "artist": "DJ Menor PR, Mc Negão Original, MC Ryan SP, Mc GP, MC Meno K, Mc Dena, Aaron Modesto, Bren",
+      "title": "Nada Pra Fazer (Casa das P*)",
+      "marketCountry": "BR",
       "firstSeen": "2026-11-30",
-      "days": 14,
-      "points": 189,
-      "peakRank": 60,
-      "lastSeen": "2026-12-22"
+      "days": 12,
+      "points": 184,
+      "peakRank": 74,
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:US:1537186681",
@@ -3448,28 +3470,6 @@
       "lastSeen": "2026-12-11"
     },
     {
-      "id": "trend:US:1831874211",
-      "artist": "Michael Bublé",
-      "title": "It's Beginning to Look a Lot like Christmas",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-19",
-      "days": 2,
-      "points": 174,
-      "peakRank": 14,
-      "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:BR:6802495727",
-      "artist": "DJ Menor PR, Mc Negão Original, MC Ryan SP, Mc GP, MC Meno K, Mc Dena, Aaron Modesto, Bren",
-      "title": "Nada Pra Fazer (Casa das P*)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 172,
-      "peakRank": 74,
-      "lastSeen": "2026-12-22"
-    },
-    {
       "id": "trend:PT:1870984045",
       "artist": "Harry Styles",
       "title": "Coming Up Roses",
@@ -3522,6 +3522,17 @@
       "days": 8,
       "points": 158,
       "peakRank": 67,
+      "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:BR:1568020292",
+      "artist": "Ariana Grande",
+      "title": "Into You",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-16",
+      "days": 4,
+      "points": 155,
+      "peakRank": 61,
       "lastSeen": "2026-12-23"
     },
     {
@@ -3668,6 +3679,17 @@
       "lastSeen": "2026-12-23"
     },
     {
+      "id": "trend:US:1796270267",
+      "artist": "SZA",
+      "title": "30 For 30 (with Kendrick Lamar)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 15,
+      "points": 141,
+      "peakRank": 65,
+      "lastSeen": "2026-12-23"
+    },
+    {
       "id": "trend:BR:6818244700",
       "artist": "Slayyyter",
       "title": "parking lot",
@@ -3732,17 +3754,6 @@
       "points": 136,
       "peakRank": 79,
       "lastSeen": "2026-12-14"
-    },
-    {
-      "id": "trend:US:1796270267",
-      "artist": "SZA",
-      "title": "30 For 30 (with Kendrick Lamar)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 14,
-      "points": 134,
-      "peakRank": 65,
-      "lastSeen": "2026-12-22"
     },
     {
       "id": "trend:BR:1879644144",
@@ -3844,17 +3855,6 @@
       "lastSeen": "2026-12-11"
     },
     {
-      "id": "trend:BR:1568020292",
-      "artist": "Ariana Grande",
-      "title": "Into You",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-16",
-      "days": 3,
-      "points": 118,
-      "peakRank": 61,
-      "lastSeen": "2026-12-18"
-    },
-    {
       "id": "trend:PT:1542103620",
       "artist": "Bad Bunny & JHAYCO",
       "title": "DÁKITI",
@@ -3937,10 +3937,10 @@
       "title": "Vette Motors",
       "marketCountry": "US",
       "firstSeen": "2026-11-30",
-      "days": 15,
-      "points": 110,
+      "days": 16,
+      "points": 111,
       "peakRank": 74,
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:BR:1893225300",
@@ -4196,6 +4196,17 @@
       "lastSeen": "2026-12-02"
     },
     {
+      "id": "trend:US:348906128",
+      "artist": "Eartha Kitt",
+      "title": "Santa Baby (Remastered 2001)",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-23",
+      "days": 1,
+      "points": 76,
+      "peakRank": 25,
+      "lastSeen": "2026-12-23"
+    },
+    {
       "id": "trend:PT:6818312381",
       "artist": "MC Jvila, Menor MC, DJ Dael & G.A",
       "title": "Geme Baixo (feat. DJ JOAO PEREIRA, Galdino & Honaiser)",
@@ -4204,6 +4215,17 @@
       "days": 9,
       "points": 75,
       "peakRank": 85,
+      "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:PT:1776157627",
+      "artist": "Plutónio",
+      "title": "Luxemburgo",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 8,
+      "points": 75,
+      "peakRank": 78,
       "lastSeen": "2026-12-23"
     },
     {
@@ -4216,17 +4238,6 @@
       "points": 75,
       "peakRank": 76,
       "lastSeen": "2026-12-23"
-    },
-    {
-      "id": "trend:PT:1776157627",
-      "artist": "Plutónio",
-      "title": "Luxemburgo",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 7,
-      "points": 74,
-      "peakRank": 78,
-      "lastSeen": "2026-12-19"
     },
     {
       "id": "trend:BR:1450330686",
@@ -4471,6 +4482,17 @@
       "lastSeen": "2026-12-05"
     },
     {
+      "id": "trend:PT:6771062236",
+      "artist": "Chico da Tina",
+      "title": "VÍCIOS",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 9,
+      "points": 58,
+      "peakRank": 90,
+      "lastSeen": "2026-12-23"
+    },
+    {
       "id": "trend:BR:1740212434",
       "artist": "Sabrina Carpenter",
       "title": "Espresso",
@@ -4579,17 +4601,6 @@
       "points": 50,
       "peakRank": 75,
       "lastSeen": "2026-12-14"
-    },
-    {
-      "id": "trend:PT:6771062236",
-      "artist": "Chico da Tina",
-      "title": "VÍCIOS",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 8,
-      "points": 49,
-      "peakRank": 90,
-      "lastSeen": "2026-12-21"
     },
     {
       "id": "trend:BR:1193701400",
@@ -4944,6 +4955,28 @@
       "lastSeen": "2026-12-21"
     },
     {
+      "id": "trend:BR:663097965",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know?",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-22",
+      "days": 2,
+      "points": 27,
+      "peakRank": 87,
+      "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:PT:6789752112",
+      "artist": "Kimo Sounds",
+      "title": "Rise Slow",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 6,
+      "points": 26,
+      "peakRank": 91,
+      "lastSeen": "2026-12-23"
+    },
+    {
       "id": "trend:PT:1228739609",
       "artist": "Dua Lipa",
       "title": "New Rules",
@@ -4988,17 +5021,6 @@
       "lastSeen": "2026-12-20"
     },
     {
-      "id": "trend:PT:6789752112",
-      "artist": "Kimo Sounds",
-      "title": "Rise Slow",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 5,
-      "points": 24,
-      "peakRank": 91,
-      "lastSeen": "2026-12-22"
-    },
-    {
       "id": "trend:PT:6771070768",
       "artist": "Chico da Tina",
       "title": "SOU GRANDE NO AMOR",
@@ -5030,6 +5052,17 @@
       "points": 24,
       "peakRank": 87,
       "lastSeen": "2026-12-12"
+    },
+    {
+      "id": "trend:US:1440760661",
+      "artist": "Jeezy",
+      "title": "Leave You Alone (feat. Ne-Yo)",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 4,
+      "points": 23,
+      "peakRank": 87,
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:US:1570323056",
@@ -5098,15 +5131,15 @@
       "lastSeen": "2026-12-08"
     },
     {
-      "id": "trend:US:1440760661",
-      "artist": "Jeezy",
-      "title": "Leave You Alone (feat. Ne-Yo)",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
+      "id": "trend:PT:1714908987",
+      "artist": "The Weeknd",
+      "title": "Wicked Games",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-17",
       "days": 3,
       "points": 19,
-      "peakRank": 87,
-      "lastSeen": "2026-12-04"
+      "peakRank": 90,
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:PT:6837048182",
@@ -5329,17 +5362,6 @@
       "lastSeen": "2026-12-14"
     },
     {
-      "id": "trend:BR:663097965",
-      "artist": "Arctic Monkeys",
-      "title": "Do I Wanna Know?",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-22",
-      "days": 1,
-      "points": 13,
-      "peakRank": 88,
-      "lastSeen": "2026-12-22"
-    },
-    {
       "id": "trend:PT:267537169",
       "artist": "The Goo Goo Dolls",
       "title": "Iris",
@@ -5494,17 +5516,6 @@
       "lastSeen": "2026-11-30"
     },
     {
-      "id": "trend:PT:1714908987",
-      "artist": "The Weeknd",
-      "title": "Wicked Games",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-17",
-      "days": 2,
-      "points": 8,
-      "peakRank": 97,
-      "lastSeen": "2026-12-22"
-    },
-    {
       "id": "trend:PT:576670459",
       "artist": "Bruno Mars",
       "title": "Just the Way You Are",
@@ -5591,6 +5602,17 @@
       "points": 5,
       "peakRank": 96,
       "lastSeen": "2026-12-04"
+    },
+    {
+      "id": "trend:BR:267537169",
+      "artist": "The Goo Goo Dolls",
+      "title": "Iris",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-23",
+      "days": 1,
+      "points": 5,
+      "peakRank": 96,
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:US:6837508830",
