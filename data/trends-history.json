@@ -2,7 +2,7 @@
   "version": 1,
   "year": 2026,
   "firstObserved": "2026-11-30",
-  "updatedAt": "2026-12-31T02:50:04.100Z",
+  "updatedAt": "2026-12-31T18:52:54.489Z",
   "entries": [
     {
       "id": "trend:PT:6823691901",
@@ -2139,6 +2139,17 @@
       "lastSeen": "2026-12-31"
     },
     {
+      "id": "trend:BR:1545270163",
+      "artist": "Ariana Grande",
+      "title": "Into You",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 23,
+      "points": 840,
+      "peakRank": 37,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:PT:171434594",
       "artist": "Andy Williams",
       "title": "It's the Most Wonderful Time of the Year",
@@ -2203,17 +2214,6 @@
       "points": 815,
       "peakRank": 33,
       "lastSeen": "2026-12-31"
-    },
-    {
-      "id": "trend:BR:1545270163",
-      "artist": "Ariana Grande",
-      "title": "Into You",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 22,
-      "points": 808,
-      "peakRank": 37,
-      "lastSeen": "2026-12-29"
     },
     {
       "id": "trend:BR:6829089538",
@@ -4009,6 +4009,17 @@
       "lastSeen": "2026-12-27"
     },
     {
+      "id": "trend:BR:6802495727",
+      "artist": "DJ Menor PR, Mc Negão Original, MC Ryan SP, Mc GP, MC Meno K, Mc Dena, Aaron Modesto, Bren",
+      "title": "Nada Pra Fazer (Casa das P*)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 13,
+      "points": 192,
+      "peakRank": 74,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:US:1440891494",
       "artist": "Drake",
       "title": "Passionfruit",
@@ -4062,17 +4073,6 @@
       "points": 187,
       "peakRank": 26,
       "lastSeen": "2026-12-27"
-    },
-    {
-      "id": "trend:BR:6802495727",
-      "artist": "DJ Menor PR, Mc Negão Original, MC Ryan SP, Mc GP, MC Meno K, Mc Dena, Aaron Modesto, Bren",
-      "title": "Nada Pra Fazer (Casa das P*)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 12,
-      "points": 184,
-      "peakRank": 74,
-      "lastSeen": "2026-12-23"
     },
     {
       "id": "trend:US:1440760661",
@@ -4394,6 +4394,17 @@
       "lastSeen": "2026-12-27"
     },
     {
+      "id": "trend:BR:1892393362",
+      "artist": "Nattan & Zé Vaqueiro",
+      "title": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 12,
+      "points": 149,
+      "peakRank": 65,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:PT:6842594070",
       "artist": "Don Toliver",
       "title": "2 MUCH $ (feat. THE-DREAM)",
@@ -4414,17 +4425,6 @@
       "points": 149,
       "peakRank": 50,
       "lastSeen": "2026-12-03"
-    },
-    {
-      "id": "trend:BR:1892393362",
-      "artist": "Nattan & Zé Vaqueiro",
-      "title": "Aproveita Que Eu Tô Brigado (Ao Vivo)",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 11,
-      "points": 148,
-      "peakRank": 65,
-      "lastSeen": "2026-12-28"
     },
     {
       "id": "trend:PT:1439640323",
@@ -5681,6 +5681,17 @@
       "lastSeen": "2026-12-26"
     },
     {
+      "id": "trend:PT:6771062236",
+      "artist": "Chico da Tina",
+      "title": "VÍCIOS",
+      "marketCountry": "PT",
+      "firstSeen": "2026-11-30",
+      "days": 11,
+      "points": 64,
+      "peakRank": 90,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:BR:1852094125",
       "artist": "PEDRO SAMPAIO, Irmãs de Pau, Mc Gw & Tasha Kaiala",
       "title": "SEQUÊNCIA C**T (feat. Clementaum)",
@@ -5701,17 +5712,6 @@
       "points": 64,
       "peakRank": 85,
       "lastSeen": "2026-12-19"
-    },
-    {
-      "id": "trend:PT:6771062236",
-      "artist": "Chico da Tina",
-      "title": "VÍCIOS",
-      "marketCountry": "PT",
-      "firstSeen": "2026-11-30",
-      "days": 10,
-      "points": 63,
-      "peakRank": 90,
-      "lastSeen": "2026-12-29"
     },
     {
       "id": "trend:PT:6837048178",
@@ -5769,6 +5769,17 @@
       "lastSeen": "2026-12-27"
     },
     {
+      "id": "trend:US:6769551476",
+      "artist": "Drake & Loe Shimmy",
+      "title": "I’m Spent",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-02",
+      "days": 6,
+      "points": 62,
+      "peakRank": 73,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:BR:1851563576",
       "artist": "Ferrugem",
       "title": "Arrependidaço (Onde Você Anda)",
@@ -5789,6 +5800,17 @@
       "points": 62,
       "peakRank": 70,
       "lastSeen": "2026-12-26"
+    },
+    {
+      "id": "trend:BR:663097965",
+      "artist": "Arctic Monkeys",
+      "title": "Do I Wanna Know?",
+      "marketCountry": "BR",
+      "firstSeen": "2026-12-22",
+      "days": 5,
+      "points": 60,
+      "peakRank": 83,
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:PT:6845794185",
@@ -5989,17 +6011,6 @@
       "lastSeen": "2026-12-26"
     },
     {
-      "id": "trend:US:6769551476",
-      "artist": "Drake & Loe Shimmy",
-      "title": "I’m Spent",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-02",
-      "days": 5,
-      "points": 49,
-      "peakRank": 73,
-      "lastSeen": "2026-12-30"
-    },
-    {
       "id": "trend:BR:1193701400",
       "artist": "Ed Sheeran",
       "title": "Perfect",
@@ -6053,17 +6064,6 @@
       "points": 46,
       "peakRank": 72,
       "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:BR:663097965",
-      "artist": "Arctic Monkeys",
-      "title": "Do I Wanna Know?",
-      "marketCountry": "BR",
-      "firstSeen": "2026-12-22",
-      "days": 4,
-      "points": 46,
-      "peakRank": 83,
-      "lastSeen": "2026-12-30"
     },
     {
       "id": "trend:US:192877465",
@@ -6130,6 +6130,39 @@
       "points": 43,
       "peakRank": 70,
       "lastSeen": "2026-12-26"
+    },
+    {
+      "id": "trend:US:6815137303",
+      "artist": "Miroa",
+      "title": "Remain (Sleep)",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-30",
+      "days": 2,
+      "points": 43,
+      "peakRank": 75,
+      "lastSeen": "2026-12-31"
+    },
+    {
+      "id": "trend:US:6773775295",
+      "artist": "Steve Lacy",
+      "title": "the feeling",
+      "marketCountry": "US",
+      "firstSeen": "2026-11-30",
+      "days": 5,
+      "points": 42,
+      "peakRank": 88,
+      "lastSeen": "2026-12-31"
+    },
+    {
+      "id": "trend:US:1137966332",
+      "artist": "Mac Miller",
+      "title": "Cinderella (feat. Ty Dolla $ign)",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-04",
+      "days": 4,
+      "points": 42,
+      "peakRank": 86,
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:US:1766595286",
@@ -6328,17 +6361,6 @@
       "points": 35,
       "peakRank": 80,
       "lastSeen": "2026-12-04"
-    },
-    {
-      "id": "trend:US:6773775295",
-      "artist": "Steve Lacy",
-      "title": "the feeling",
-      "marketCountry": "US",
-      "firstSeen": "2026-11-30",
-      "days": 4,
-      "points": 34,
-      "peakRank": 88,
-      "lastSeen": "2026-12-30"
     },
     {
       "id": "trend:BR:425465351",
@@ -6561,17 +6583,6 @@
       "lastSeen": "2026-12-25"
     },
     {
-      "id": "trend:US:1137966332",
-      "artist": "Mac Miller",
-      "title": "Cinderella (feat. Ty Dolla $ign)",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-04",
-      "days": 3,
-      "points": 27,
-      "peakRank": 86,
-      "lastSeen": "2026-12-30"
-    },
-    {
       "id": "trend:US:1770160814",
       "artist": "Ella Langley",
       "title": "weren't for the wind",
@@ -6592,6 +6603,17 @@
       "points": 26,
       "peakRank": 91,
       "lastSeen": "2026-12-23"
+    },
+    {
+      "id": "trend:US:1146195720",
+      "artist": "Frank Ocean",
+      "title": "Nights",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-28",
+      "days": 4,
+      "points": 26,
+      "peakRank": 85,
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:PT:6842594072",
@@ -6627,17 +6649,6 @@
       "lastSeen": "2026-12-26"
     },
     {
-      "id": "trend:US:6815137303",
-      "artist": "Miroa",
-      "title": "Remain (Sleep)",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-30",
-      "days": 1,
-      "points": 26,
-      "peakRank": 75,
-      "lastSeen": "2026-12-30"
-    },
-    {
       "id": "trend:BR:1422955211",
       "artist": "Bon Jovi",
       "title": "Livin' On a Prayer",
@@ -6647,17 +6658,6 @@
       "points": 25,
       "peakRank": 87,
       "lastSeen": "2026-12-20"
-    },
-    {
-      "id": "trend:US:1146195720",
-      "artist": "Frank Ocean",
-      "title": "Nights",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-28",
-      "days": 3,
-      "points": 25,
-      "peakRank": 85,
-      "lastSeen": "2026-12-30"
     },
     {
       "id": "trend:US:1546390051",
@@ -6990,6 +6990,17 @@
       "lastSeen": "2026-12-18"
     },
     {
+      "id": "trend:PT:1767438349",
+      "artist": "Calema",
+      "title": "Amar Pela Metade",
+      "marketCountry": "PT",
+      "firstSeen": "2026-12-30",
+      "days": 2,
+      "points": 17,
+      "peakRank": 87,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:BR:1440667795",
       "artist": "Justin Bieber",
       "title": "Mistletoe",
@@ -7287,6 +7298,17 @@
       "lastSeen": "2026-12-31"
     },
     {
+      "id": "trend:BR:6824687575",
+      "artist": "LUDMILLA, HITMAKER & Puterrier",
+      "title": "Bi Festinha",
+      "marketCountry": "BR",
+      "firstSeen": "2026-11-30",
+      "days": 2,
+      "points": 12,
+      "peakRank": 92,
+      "lastSeen": "2026-12-31"
+    },
+    {
       "id": "trend:BR:1440098017",
       "artist": "Sia",
       "title": "Snowman",
@@ -7364,15 +7386,15 @@
       "lastSeen": "2026-12-26"
     },
     {
-      "id": "trend:BR:6824687575",
-      "artist": "LUDMILLA, HITMAKER & Puterrier",
-      "title": "Bi Festinha",
-      "marketCountry": "BR",
-      "firstSeen": "2026-11-30",
-      "days": 1,
+      "id": "trend:US:1440860400",
+      "artist": "Kendrick Lamar",
+      "title": "Money Trees (feat. Jay Rock)",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-30",
+      "days": 2,
       "points": 9,
-      "peakRank": 92,
-      "lastSeen": "2026-11-30"
+      "peakRank": 95,
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:PT:1537015680",
@@ -7428,6 +7450,17 @@
       "points": 8,
       "peakRank": 93,
       "lastSeen": "2026-12-29"
+    },
+    {
+      "id": "trend:US:1481874619",
+      "artist": "Travis Scott",
+      "title": "HIGHEST IN THE ROOM",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-30",
+      "days": 2,
+      "points": 7,
+      "peakRank": 96,
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:BR:1889992117",
@@ -7551,20 +7584,20 @@
       "lastSeen": "2026-12-26"
     },
     {
-      "id": "trend:US:1481874619",
-      "artist": "Travis Scott",
-      "title": "HIGHEST IN THE ROOM",
-      "marketCountry": "US",
-      "firstSeen": "2026-12-30",
-      "days": 1,
-      "points": 5,
-      "peakRank": 96,
-      "lastSeen": "2026-12-30"
-    },
-    {
       "id": "trend:US:6798042825",
       "artist": "Koe Wetzel & Ella Langley",
       "title": "Jaded",
+      "marketCountry": "US",
+      "firstSeen": "2026-12-31",
+      "days": 1,
+      "points": 5,
+      "peakRank": 96,
+      "lastSeen": "2026-12-31"
+    },
+    {
+      "id": "trend:US:1418213383",
+      "artist": "Drake",
+      "title": "Nice For What",
       "marketCountry": "US",
       "firstSeen": "2026-12-31",
       "days": 1,
@@ -7683,26 +7716,15 @@
       "lastSeen": "2026-12-26"
     },
     {
-      "id": "trend:PT:1767438349",
-      "artist": "Calema",
-      "title": "Amar Pela Metade",
-      "marketCountry": "PT",
-      "firstSeen": "2026-12-30",
-      "days": 1,
-      "points": 3,
-      "peakRank": 98,
-      "lastSeen": "2026-12-30"
-    },
-    {
-      "id": "trend:US:1440860400",
-      "artist": "Kendrick Lamar",
-      "title": "Money Trees (feat. Jay Rock)",
+      "id": "trend:US:1440859905",
+      "artist": "Lil Wayne",
+      "title": "Love Me (feat. Drake & Future)",
       "marketCountry": "US",
-      "firstSeen": "2026-12-30",
+      "firstSeen": "2026-12-31",
       "days": 1,
       "points": 3,
       "peakRank": 98,
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "trend:PT:1889992116",
